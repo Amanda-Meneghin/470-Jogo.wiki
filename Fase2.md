@@ -1,4 +1,4 @@
-## Fase 2
+## Fase 2 Descrição
  A segunda fase se passará no Parque Nascente do rio Tietê, um ambiente com muitas árvores e inimigos voadores, sendo uma fase predominantemente de tiros. Os animais que utilizaremos serão o Falcão, a Cabeça Seca e o João-de-Barro, sendo o Falcão um mini chefe da fase. A música que incluiremos nesta fase será 'Welcome To The Jungle' do Guns N' Roses. Essa música foi escolhida por ser mais agitada e representar melhor a natureza do ambiente onde o protagonista se encontra. Além disso, o título da música, em tradução literal, significa 'Bem-Vindo à Selva', o que se alinha perfeitamente com o cenário da fase.
 
 ## Personagens
