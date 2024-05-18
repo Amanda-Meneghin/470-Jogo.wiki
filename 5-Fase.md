@@ -5,4 +5,6 @@
 
 ## Enilvaldo o Elefante
 
+Enivaldo é um elefante albino com olhos vermelhos. A escolha do branco como cor principal para ele, e o vermelho como um detalhe nos olhos, deve-se à frequente utilização do branco como um tom neutro que pode realçar outras cores ao seu redor. O vermelho foi escolhido como um detalhe nos olhos para destacar-se em meio ao branco e transmitir uma sensação de elegância, ao mesmo tempo em que cria uma aura ameaçadora, pois ele será o último inimigo do jogo.
+
 ![05237c22-8c28-4ef9-8da0-82138bbab4ca](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/1d58e0eb-5bc3-4e07-af04-5a5ecaa96c4b)
