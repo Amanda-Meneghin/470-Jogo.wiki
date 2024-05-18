@@ -2,6 +2,7 @@
  A primeira fase se passará na Nascente do rio Tietê, onde será localizada a vila onde nosso personagem nasceu e foi criado. Os animais que utilizaremos serão o C, a rã escavadeira e uma capivara, sendo o jacaré um mini chefe da fase. A música que iremos incluir nesta fase será 'Rios sem Margens' de Miguel Sanches. Essa música foi escolhida por ser calma, ideal para uma fase que funcione basicamente como um tutorial do jogo.
 
 ## Personagens
+Na parte inicial até o meio do jogo, optamos por deixar as paletas de cores dos personagens condizentes com a realidade. Por isso, as cores usadas nos animais são as mesmas que eles têm na natureza.
 
 ### Jaca o jacaré
 ![4bbec661-c6b4-497f-abcf-aa38e4a9adcd](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/5b1d07b4-337b-4be4-8f71-69a2803303ae)
