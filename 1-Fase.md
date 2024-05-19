@@ -7,6 +7,12 @@ Na parte inicial até o meio do jogo, optamos por deixar as paletas de cores dos
 ### Jaca o jacaré
 ![4bbec661-c6b4-497f-abcf-aa38e4a9adcd](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/5b1d07b4-337b-4be4-8f71-69a2803303ae)
 
+Jaca é um jacaré humanoide imponente que serve como o chefe da fase inicial do jogo, que se passa na nascente do Rio Tietê. Ele é um personagem carismático e aterrorizante, cuja presença marca o primeiro grande desafio para os jogadores.
+
+Astuto e Estratégico: Jaca é extremamente inteligente e conhecido por sua habilidade em elaborar planos complexos e eficazes. Ele conhece cada centímetro da nascente do Rio Tietê e usa esse conhecimento para armar emboscadas e criar obstáculos para os jogadores.
+
+"Conheço cada pedra e correnteza deste rio. Você não tem para onde correr."
+
 ### rã escavadeira
 ![867b1b75-4449-488c-8286-0ccb7ba4e080](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/038f4ca6-84b8-4693-ab7f-925380d8ad93)
 
