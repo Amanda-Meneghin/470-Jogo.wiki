@@ -10,6 +10,12 @@ Fase 4: A quarta fase se passará no Ceasa, onde será um ambiente deserto com a
 ![IMG_20240517_105655_628 (1) (2).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/605801f6-37b8-4064-be48-883a46de7c6f)
 
 
-### Mico Leão Dourado 
+###  Leandro, o Mico-Leão Dourado
 
 ![IMG_20240517_105655_628 (1) (3).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a9890720-dbc0-4811-89d0-cf38e8eae247)
+
+Leandro, o Mico-Leão Dourado, é o temível chefe da quarta fase do jogo, que se passa no ambiente árido e velho oeste do Ceasa. Ele é um líder cruel e calculista, que exerce seu poder sobre os outros macacos através do medo e da intimidação, além de usar uma poderosa bazuca como arma.
+
+Tirânico e Autoritário: Leandro é um líder tirânico que governa com punho de ferro. Ele exige obediência absoluta de seus subordinados e não tolera desafios à sua autoridade. Sua presença inspira medo e submissão em todos os macacos ao seu redor.
+
+"O medo é minha arma mais poderosa. Veja como todos se curvam diante de mim!"
