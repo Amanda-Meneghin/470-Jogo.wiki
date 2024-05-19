@@ -21,6 +21,7 @@ As Ras Escavadeiras são um grupo de rãs humanoides, ferozmente leais a Jaca, q
 Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. Elas têm uma forte ética de trabalho e são conhecidas por sua habilidade em cavar e escavar terrenos difíceis, criando túneis e armadilhas que protegem a base de Jaca. Nada as detém quando têm uma tarefa a cumprir.
 
 "Ninguém passa por aqui sem enfrentar nossas armadilhas!"
+
 "Rápido, escavem!"
 
 ### Cap a capivara
