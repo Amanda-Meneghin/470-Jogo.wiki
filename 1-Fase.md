@@ -23,7 +23,7 @@ Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. E
 "Ninguém passa por aqui sem enfrentar nossas armadilhas!"
 "Rápido, escavem!"
 
-###Cap a capivara
+### Cap a capivara
 ![608fbd64-050e-4527-b7b5-52181c723af2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3ec2a2db-62da-42b9-8c0a-d99ee27875fb)
 
 Capi é uma capivara sábia e amigável que se torna uma aliada valiosa para o protagonista do jogo. Sua personalidade combina características de lealdade, inteligência e bondade, tornando-a um companheiro confiável e essencial durante a aventura.
