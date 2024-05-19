@@ -7,3 +7,9 @@ Usamos roxo para a roupa inteira dele, para transmitir a sensação de criativid
 ![438d5503-bb31-4a48-9be4-4fc3e42fbecb](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/853a9974-c771-4fed-bb44-34e48e89fec3)
 
 ## Personalidade
+
+Tilio é um herói improvável, uma tilápia corajosa e determinada que se destaca como protagonista do jogo. Sua personalidade é marcada por uma mistura única de coragem, inteligência e uma determinação inabalável.
+
+Corajoso e Determinado: Apesar de sua aparência modesta, Tilio é incrivelmente corajoso e determinado. Ele enfrenta desafios aparentemente impossíveis com resolução inabalável, recusando-se a recuar diante da adversidade.
+
+"Não importa o tamanho do peixe, o que importa é o tamanho de sua determinação."
