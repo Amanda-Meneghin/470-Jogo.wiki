@@ -12,11 +12,17 @@ Diligente e Vigilante: A Centopeia Sentinela é extremamente diligente em sua fu
 
 "Nenhum intruso passará enquanto eu estiver aqui."
 
-### Sanguessuga 
+### Sanguessugas do Foso
 
 ![IMG_20240517_105727_267_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/c3dc08cf-7182-4275-8d6d-09a8f323928e)
 
+As Sanguessugas do Foso são criaturas sinistras e implacáveis que habitam as águas escuras ao redor do Mosteiro de São Bento. Com um comportamento predatório e uma lealdade cega a Beelze, elas representam um perigo constante para qualquer intruso que tente atravessar o foso.
 
+Vorazes e Insaciáveis: As Sanguessugas do Foso têm uma fome insaciável. Elas estão sempre à procura de sangue fresco e atacam qualquer ser vivo que entre em seu domínio. Sua voracidade as torna extremamente perigosas, pois não hesitam em atacar em massa para saciar sua fome.
+
+"Atravessar o foso é uma sentença de morte, selada pelo beijo frio das sanguessugas."
+
+"As águas escuras escondem predadores famintos, prontos para drenar a vida dos incautos."
 
 ### Beelze a Mosca
 
