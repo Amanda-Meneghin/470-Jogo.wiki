@@ -3,11 +3,23 @@
 
 ## Personagens
 
-### Enilvaldo o Elefante
+### Enilvaldo, o Elefante Albino
+
+![05237c22-8c28-4ef9-8da0-82138bbab4ca](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/1d58e0eb-5bc3-4e07-af04-5a5ecaa96c4b)
 
 Enivaldo é um elefante albino com olhos vermelhos. A escolha do branco como cor principal para ele, e o vermelho como um detalhe nos olhos, deve-se à frequente utilização do branco como um tom neutro que pode realçar outras cores ao seu redor. O vermelho foi escolhido como um detalhe nos olhos para destacar-se em meio ao branco e transmitir uma sensação de elegância, ao mesmo tempo em que cria uma aura ameaçadora, pois ele será o último inimigo do jogo.
 
-![05237c22-8c28-4ef9-8da0-82138bbab4ca](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/1d58e0eb-5bc3-4e07-af04-5a5ecaa96c4b)
+Enilvaldo é um elefante albino imponente e temido que governa a prisão onde se passa a quinta fase do jogo. Sua personalidade é uma mistura de autoridade implacável, astúcia e um senso distorcido de justiça.
+
+Autoritário e Dominador: Enilvaldo exerce autoridade absoluta sobre a prisão e seus habitantes. Ele impõe sua vontade com força bruta e não tolera desafios à sua liderança. Sua presença imponente inspira temor em todos que o rodeiam.
+
+"Nesta prisão, eu sou a lei! Desobedecer minhas ordens é um convite para a dor."
+
+"A justiça será feita, mesmo que eu tenha que derrubar cada parede desta prisão com minhas próprias presas."
+
+
+
+
 
 # Cenário
 
