@@ -1,7 +1,9 @@
 ## Descrição
 O protagonista será uma tilápia humanoide verde que tem um temperamento pacífico, ele usa roupas militares com um aquário na cabeça para conseguir respirar.
 
-## Paleta de Cores
+## Tilio, o Herói Aquático
+
+# Paleta de Cores
 Usamos roxo para a roupa inteira dele, para transmitir a sensação de criatividade, enquanto para as suas galochas foi usada a cor amarela, não só para fazer um contraste com o roxo, mas também porque o amarelo está associado ao sentimento de otimismo, criando assim um equilíbrio entre as duas cores. O verde da cabeça foi usado justamente porque o animal já tem essa cor na natureza.
 
 ![438d5503-bb31-4a48-9be4-4fc3e42fbecb](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/853a9974-c771-4fed-bb44-34e48e89fec3)
