@@ -32,3 +32,7 @@ Capi é uma capivara sábia e amigável que se torna uma aliada valiosa para o p
 Sábia e Conhecedora: Capi tem um vasto conhecimento sobre o ecossistema do Rio Tietê e seus arredores. Ela conhece bem as plantas, os animais, e os segredos das águas e florestas, oferecendo conselhos úteis e estratégias para o protagonista superar os desafios.
 
 "Cada problema tem sua solução, e cada caminho difícil leva a um destino melhor."
+
+# Cenário 
+
+Para a fase 1, a escolha do azul para a nascente representa serenidade e bege para a areia para manter uma harmonia representando calma, trazendo uma atmosfera relaxante, e opor fim o vermelho nas casas da vila trazendo uma vivacidade.
