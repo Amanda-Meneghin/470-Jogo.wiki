@@ -5,10 +5,17 @@ Fase 4: A quarta fase se passará no Ceasa, onde será um ambiente deserto com a
 ![IMG_20240517_105655_628 (1) (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/05d10207-9c07-438d-9ce2-dc7c0b827ea0)
 
 
-### Bugio 
+### Bruno, o Bugio
 
 ![IMG_20240517_105655_628 (1) (2).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/605801f6-37b8-4064-be48-883a46de7c6f)
 
+Bruno é um bugio que serve como um dos subordinados mais maltratados e temidos por Leandro, o Mico-Leão Dourado. Sua personalidade reflete uma mistura de medo, submissão e uma necessidade desesperada de sobrevivência em um ambiente dominado pelo tirano e ele tambem submete seus filhotes a obedecer as ordens de Leandro.
+
+Aterrorizado e Submisso: Bruno vive em constante medo da ira de Leandro. Ele aprendeu que desafiar ou desobedecer seu líder resulta em punições severas, então ele se submete obedientemente às ordens de Leandro para evitar sofrer consequências ainda piores.
+
+"Eu faço o que ele diz... Por favor, não me machuque..."
+
+"Tudo o que eu quero é sobreviver... Mesmo que seja apenas por mais um dia..."
 
 ###  Leandro, o Mico-Leão Dourado
 
