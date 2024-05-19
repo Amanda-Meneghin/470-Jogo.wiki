@@ -1,9 +1,16 @@
 Fase 4: A quarta fase se passará no Ceasa, onde será um ambiente deserto com algumas mecânicas de água, lembrando um pouco o Velho Oeste. Os animais que utilizaremos serão o Muriqui do Norte, o Mico-leão-dourado e o Bugio, sendo o Mico-leão-dourado o mini boss da fase. A música que incluiremos nesta fase será 'A Morte do Vaqueiro'. Essa música foi escolhida para se adequar ao ambiente seco e árido do Ceasa, criando uma atmosfera que remete ao cenário desafiador e perigoso que os jogadores enfrentam.
 
-### Muriqui Do Norte
+### Marcelo, o Moriqui Traiçoeiro
 
 ![IMG_20240517_105655_628 (1) (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/05d10207-9c07-438d-9ce2-dc7c0b827ea0)
 
+Marcelo é um moriqui do norte que se apresenta como um aliado em potencial para o jogador, mas na verdade é um traidor que pretende entregá-los a Leandro, o Mico-Leão Dourado. Sua personalidade é astuta, manipuladora e cheia de ressentimento.
+
+Astuto e Manipulador: Marcelo é extremamente astuto e habilidoso em manipular os outros para seu próprio benefício. Ele usa sua aparência inocente e sua história comovente para ganhar a confiança do jogador, enquanto secretamente elabora planos para traí-los.
+
+"Você precisa de alguém como eu ao seu lado, alguém que conhece os segredos deste lugar."
+
+"Desculpe, mas negócios são negócios. Eu não posso arriscar minha própria pele por você."
 
 ### Bruno, o Bugio
 
