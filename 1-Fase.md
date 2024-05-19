@@ -23,5 +23,11 @@ Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. E
 "Ninguém passa por aqui sem enfrentar nossas armadilhas!"
 "Rápido, escavem!"
 
-### capivara
+###Cap a capivara
 ![608fbd64-050e-4527-b7b5-52181c723af2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3ec2a2db-62da-42b9-8c0a-d99ee27875fb)
+
+Capi é uma capivara sábia e amigável que se torna uma aliada valiosa para o protagonista do jogo. Sua personalidade combina características de lealdade, inteligência e bondade, tornando-a um companheiro confiável e essencial durante a aventura.
+
+Sábia e Conhecedora: Capi tem um vasto conhecimento sobre o ecossistema do Rio Tietê e seus arredores. Ela conhece bem as plantas, os animais, e os segredos das águas e florestas, oferecendo conselhos úteis e estratégias para o protagonista superar os desafios.
+
+"Cada problema tem sua solução, e cada caminho difícil leva a um destino melhor."
