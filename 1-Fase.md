@@ -39,3 +39,5 @@ Para a fase 1, a escolha do azul para a nascente representa serenidade e bege pa
 ![Fase 1](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/85d39fdd-91ad-426b-b39d-86d1a125dc43)
 
 ## Jogabilidade
+
+O personagem é introduzido a sua primeira missão, em seguida é direcionado a falar com a capivara, que se torna sua aliada, juntos enfrentam o seu primeiro inimigo que são as rãs, e por fim sai da Nascente e adentra na floresta.
