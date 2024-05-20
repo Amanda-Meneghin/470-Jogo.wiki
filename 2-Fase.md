@@ -38,3 +38,5 @@ Para a fase 2, a escolha do verde escuro para as arvores representa vida e marro
 ![Fase 2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/ac87f934-df4a-49ca-b4ad-c3a4cc89e818)
 
 ## Jogabilidade
+
+Ao adentrar na floresta, um exercito de cabeça-seca irá enfrentar o protagonista, depois é direcionado a encontrar uma casa de barro, onde dentro dela se encontra o João de Barro, logo após o enfrentar vamos ao segundo cômodo onde encontramos o falcão o ultimo inimigo dessa fase.
