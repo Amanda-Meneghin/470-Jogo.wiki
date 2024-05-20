@@ -26,7 +26,7 @@ Vorazes e Insaciáveis: As Sanguessugas do Foso têm uma fome insaciável. Elas 
 
 "As águas escuras escondem predadores famintos, prontos para drenar a vida dos incautos."
 
-### Bluelze a Mosca
+### Bluelze, A Mosca
 
 ![IMG_20240517_105723_640_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/2ae9f77e-c8fe-46e3-8eeb-118ebcd085bf)
 ![IMG_20240517_105720_344_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/8d71eb3e-ec78-4224-9ad3-8c1aca86c1d7)
