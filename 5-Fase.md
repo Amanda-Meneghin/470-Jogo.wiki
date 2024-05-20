@@ -20,6 +20,8 @@ Autoritário e Dominador: Enilvaldo exerce autoridade absoluta sobre a prisão e
 
 ![IMG_20240520_075949_495_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a2b075be-7775-4b77-85aa-045c54139c9f)
 
+Leoa terá paletas amarelos/laranjas representado a leveza e criatividade que ela representa para os outros
+
 Alinea é uma leoa corajosa e destemida que serve como uma das subordinadas de Enilvaldo, o Elefante Albino, na prisão. Sua personalidade é marcada por uma mistura de independência, determinação e um senso forte de justiça.
 
 Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu próprio caminho em vez de se curvar à autoridade de Enilvaldo cegamente. Ela é corajosa e não tem medo de desafiar as ordens injustas do elefante quando necessário.
@@ -31,6 +33,8 @@ Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu pr
 ### Niviana, a Pantera Sábia
 
 ![IMG_20240520_080024_051_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/7b7548f6-9c02-492a-8e17-ce901ca93602)
+
+Pantera Negra é representada como uma pessoa forte, e o preto representa seu empoderamento e mistério, juntamente com branco de suas roupas que representa leveza e a paz de uma grande sabedoria
 
 Niviana é uma pantera negra imponente e sábia que atua como conselheira de Enilvaldo, o Elefante Albino, na prisão. Além disso, ela desempenha o papel de figura materna e mentora para Alinea, a Leoa Desafiadora. Sua personalidade é marcada por uma sabedoria profunda, compaixão e uma presença tranquila e reconfortante.
 
@@ -45,11 +49,6 @@ Sabedoria Ancestral: Niviana é reverenciada por sua sabedoria e experiência, a
 Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cinza trazendo um ambiente desanimado e severo, o vermelho nas camas intensifica a sensação de ansiedade mas ao mesmo tempo uma vivacidade, e o marrom para os bancos na área de lazer trazendo um pouco de conforto.
 
 ![Fase 5](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/d43764f0-86ee-4b59-9468-7042a51c34e0)
-
-### Paleta De Cores 
-* Leoa terá paletas amarelos/laranjas representado a leveza e criatividade que ela representa para os outros
-* Pantera Negra é representada como uma pessoa forte, e o preto representa seu empoderamento e mistério, juntamente com branco de suas roupas que representa leveza e a paz de uma grande sabedoria
-
 
 ## Jogabilidade
 
