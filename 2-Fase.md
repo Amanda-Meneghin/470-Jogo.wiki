@@ -20,7 +20,7 @@ Disciplinadas e Leais: As Aves Cabeça-Seca são extremamente leais a Zeca. Elas
 
 "Ataquem em formação, não dêem chance ao inimigo!"
 
-### Jão o João-de-Barro
+### Jão, o João-de-Barro
 ![45255915-3a4b-4ed6-a0e6-358868446176](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3354da9b-2271-4722-aaeb-18ed7709365e)
 
 Jão, o João-de-Barro, é o guardião leal da sala de Zeca, o Falcão. Ele é uma figura respeitada por sua inteligência, dedicação e habilidades de construção. A personalidade de Jão reflete um equilíbrio entre um artesão meticuloso e um guerreiro determinado.
