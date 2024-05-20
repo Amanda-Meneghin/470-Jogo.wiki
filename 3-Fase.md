@@ -41,6 +41,14 @@ Fanático e Religioso: Beelze tem um fervor religioso distorcido, vendo-se como 
 
 ## Cenario
 
-![](![IMG_20240519_214114_542_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1330bf70-682f-4bcf-9c21-d9a213d49ee3)
+(![IMG_20240519_214114_542_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1330bf70-682f-4bcf-9c21-d9a213d49ee3)
+
+ Mosteiro de são bento um missa linda, que esconde bichos sombrios, história macabra e que nem todo enviado por jesus é uma pessoa boa.
+
+## Paleta De Cores 
+* Centopéia será representada pela cor vermelha escura, uma cor atraente porém de alerta e demonstrar que nem todos que pregam são boas pessoas, pois vermelho seria a cor do pecado.
+* Sanguessuga será representada por preto e roxo, algo sobrenatural, e que também faz a apologia ao mal e a hipocrisia do dízimo
+* Mosca, o Boss forte será representado por preto e cinza, e suas larvas serão amarelas. Para conduzir com alerta ao jogador e por eles serem sagrados e entidades divinas para a igreja.
+* A igreja terá sua ambientação mórbida, com cores neutras e frias, representado o terror e suspense que nessa fase aguarda.
 
 ## Jogabilidade
