@@ -38,3 +38,7 @@ Fanático e Religioso: Beelze tem um fervor religioso distorcido, vendo-se como 
 "Vocês ousam profanar este santuário? Serão purificados pela fúria do enxame!"
 
 "Eu sou o escolhido, o líder divino deste lugar sagrado. Preparem-se para o julgamento!"
+
+## Cenario
+
+## Jogabilidade
