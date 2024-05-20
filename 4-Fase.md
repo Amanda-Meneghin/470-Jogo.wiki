@@ -49,3 +49,5 @@ Ceasa, um dos lugares mais movimentados de São Paulo..ficou vazio e abandonado?
 * Ceasa será dominado por cores quentes e neutras, representando um pouco a seca, e até o velho peste e o um vazio ilimitado em um dos lugares que já foi mais movimentado de São Paulo 
 
 ## Jogabilidade
+
+Marcelo fingira ser um aliado para levar o Protagonista para Bruno executar ele, Bruno terá um exercito de bugios que atacaram o protagonista com paus e pedras e na batalha contra o Leandro o protagonista terá que desviar de ataques explosivos e atacar Leandro a distancia.
