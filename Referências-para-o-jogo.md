@@ -27,9 +27,6 @@
 ![carro](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/a8c46e4c-6ea8-4ed1-83e4-65d3dc21c24e)
 ![cowboy](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/ddbe5d94-7f19-45ef-94d3-ec151099378b)
 ![ceasa](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/2fdff5a3-2053-43ed-a963-4713bc861873)
-![bg](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/ebf771f6-9487-4d74-9d47-0ab03ace82f8)
-![prisão](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/534b94e3-83ff-4028-846a-c72de8dafcff)
-![tropa](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/9fa21129-06c1-4a72-bb3e-0e42a0a3f269)
 
 ## referências para a fase 5
 
