@@ -32,8 +32,10 @@ Diligente e Meticuloso: Jão é extremamente diligente em suas tarefas. Como um 
 
 "Minha construção é minha honra. Não permitirei que a destrua."
 
-# Cenário 
+## Cenário 
 
 Para a fase 2, a escolha do verde escuro para as arvores representa vida e marrom para os troncos está associado a terra, assim trazendo a harmonia de um ambiente natural e tranquilo, e o azul para o rio como um complementar trazendo serenidade.
 
 ![Fase 2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/ac87f934-df4a-49ca-b4ad-c3a4cc89e818)
+
+## Jogabilidade
