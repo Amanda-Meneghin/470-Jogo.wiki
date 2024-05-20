@@ -46,6 +46,11 @@ Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cin
 
 ![Fase 5](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/d43764f0-86ee-4b59-9468-7042a51c34e0)
 
+### Paleta De Cores 
+* Leoa terá paletas amarelos/laranjas representado a leveza e criatividade que ela representa para os outros
+* Pantera Negra é representada como uma pessoa forte, e o preto representa seu empoderamento e mistério, juntamente com branco de suas roupas que representa leveza e a paz de uma grande sabedoria
+
+
 ## Jogabilidade
 
 O enivaldo irá atacar dando um dash correndo em direção ao protagonista e junto Alinea ficará perto para dar ataques corpo a corpo, enquanto Niviana ficará dando conselhos de ataques para eles, se aproximando e afastando rapidamente.
