@@ -3,7 +3,7 @@ Fase 1: A primeira fase se passará na Nascente do rio Tietê, onde será locali
 ## Personagens
 Na parte inicial até o meio do jogo, optamos por deixar as paletas de cores dos personagens condizentes com a realidade. Por isso, as cores usadas nos animais são as mesmas que eles têm na natureza.
 
-### Jaca o jacaré
+### Jaca, o jacaré
 ![4bbec661-c6b4-497f-abcf-aa38e4a9adcd](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/5b1d07b4-337b-4be4-8f71-69a2803303ae)
 
 Jaca é um jacaré humanoide imponente que serve como o chefe da fase inicial do jogo, que se passa na nascente do Rio Tietê. Ele é um personagem carismático e aterrorizante, cuja presença marca o primeiro grande desafio para os jogadores.
@@ -23,12 +23,12 @@ Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. E
 
 "Rápido, escavem!"
 
-### Cap a capivara
+### Cap, a capivara
 ![608fbd64-050e-4527-b7b5-52181c723af2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3ec2a2db-62da-42b9-8c0a-d99ee27875fb)
 
-Capi é uma capivara sábia e amigável que se torna uma aliada valiosa para o protagonista do jogo. Sua personalidade combina características de lealdade, inteligência e bondade, tornando-a um companheiro confiável e essencial durante a aventura.
+Cap é uma capivara sábia e amigável que se torna uma aliada valiosa para o protagonista do jogo. Sua personalidade combina características de lealdade, inteligência e bondade, tornando-a um companheiro confiável e essencial durante a aventura.
 
-Sábia e Conhecedora: Capi tem um vasto conhecimento sobre o ecossistema do Rio Tietê e seus arredores. Ela conhece bem as plantas, os animais, e os segredos das águas e florestas, oferecendo conselhos úteis e estratégias para o protagonista superar os desafios.
+Sábia e Conhecedora: Cap tem um vasto conhecimento sobre o ecossistema do Rio Tietê e seus arredores. Ela conhece bem as plantas, os animais, e os segredos das águas e florestas, oferecendo conselhos úteis e estratégias para o protagonista superar os desafios.
 
 "Cada problema tem sua solução, e cada caminho difícil leva a um destino melhor."
 
