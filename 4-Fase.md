@@ -35,3 +35,7 @@ Leandro, o Mico-Leão Dourado, é o temível chefe da quarta fase do jogo, que s
 Tirânico e Autoritário: Leandro é um líder tirânico que governa com punho de ferro. Ele exige obediência absoluta de seus subordinados e não tolera desafios à sua autoridade. Sua presença inspira medo e submissão em todos os macacos ao seu redor.
 
 "O medo é minha arma mais poderosa. Veja como todos se curvam diante de mim!"
+
+## Cenario
+
+## Jogabilidade
