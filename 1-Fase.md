@@ -33,8 +33,9 @@ Sábia e Conhecedora: Capi tem um vasto conhecimento sobre o ecossistema do Rio 
 
 "Cada problema tem sua solução, e cada caminho difícil leva a um destino melhor."
 
-# Cenário 
+## Cenário 
 
 Para a fase 1, a escolha do azul para a nascente representa serenidade e bege para a areia para manter uma harmonia representando calma, trazendo uma atmosfera relaxante, e opor fim o vermelho nas casas da vila trazendo uma vivacidade.
 
 ![Fase 1](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/85d39fdd-91ad-426b-b39d-86d1a125dc43)
+
