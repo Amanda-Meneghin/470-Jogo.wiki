@@ -38,6 +38,6 @@ Tirânico e Autoritário: Leandro é um líder tirânico que governa com punho d
 
 ## Cenario
 
-![](![IMG_20240519_214059_014_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a85f83e5-52a3-4b92-875a-0399e759447b))
+![](![IMG_20240519_214114_542_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1330bf70-682f-4bcf-9c21-d9a213d49ee3)
 
 ## Jogabilidade
