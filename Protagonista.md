@@ -1,7 +1,7 @@
 ## Descrição
 O protagonista será uma tilápia humanoide verde que tem um temperamento pacífico, ele usa roupas militares com um aquário na cabeça para conseguir respirar.
 
-# Tilio, o Herói Aquático
+# Tilapío, o Herói Aquático
 
 ### Paleta de Cores
 Usamos roxo para a roupa inteira dele, para transmitir a sensação de criatividade, enquanto para as suas galochas foi usada a cor amarela, não só para fazer um contraste com o roxo, mas também porque o amarelo está associado ao sentimento de otimismo, criando assim um equilíbrio entre as duas cores. O verde da cabeça foi usado justamente porque o animal já tem essa cor na natureza.
@@ -10,8 +10,8 @@ Usamos roxo para a roupa inteira dele, para transmitir a sensação de criativid
 
 ## Personalidade
 
-Tilio é um herói improvável, uma tilápia corajosa e determinada que se destaca como protagonista do jogo. Sua personalidade é marcada por uma mistura única de coragem, inteligência e uma determinação inabalável.
+Tilapio é um herói improvável, uma tilápia corajosa e determinada que se destaca como protagonista do jogo. Sua personalidade é marcada por uma mistura única de coragem, inteligência e uma determinação inabalável.
 
-Corajoso e Determinado: Apesar de sua aparência modesta, Tilio é incrivelmente corajoso e determinado. Ele enfrenta desafios aparentemente impossíveis com resolução inabalável, recusando-se a recuar diante da adversidade.
+Corajoso e Determinado: Apesar de sua aparência modesta, Tilapio é incrivelmente corajoso e determinado. Ele enfrenta desafios aparentemente impossíveis com resolução inabalável, recusando-se a recuar diante da adversidade.
 
 "Não importa o tamanho do peixe, o que importa é o tamanho de sua determinação."
