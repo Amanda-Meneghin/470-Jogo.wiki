@@ -26,12 +26,12 @@ Vorazes e Insaciáveis: As Sanguessugas do Foso têm uma fome insaciável. Elas 
 
 "As águas escuras escondem predadores famintos, prontos para drenar a vida dos incautos."
 
-### Beelze a Mosca
+### Bluelze a Mosca
 
 ![IMG_20240517_105723_640_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/2ae9f77e-c8fe-46e3-8eeb-118ebcd085bf)
 ![IMG_20240517_105720_344_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/8d71eb3e-ec78-4224-9ad3-8c1aca86c1d7)
 
-Beelze é um mutante que lidera um enxame de moscas e serve como o chefe da terceira fase do jogo, localizada no Mosteiro de São Bento. Ele tem uma presença aterrorizante e uma personalidade que combina fanatismo religioso, crueldade e astúcia.
+Bluelze é um mutante que lidera um enxame de moscas e serve como o chefe da terceira fase do jogo, localizada no Mosteiro de São Bento. Ele tem uma presença aterrorizante e uma personalidade que combina fanatismo religioso, crueldade e astúcia.
 
 Fanático e Religioso: Beelze tem um fervor religioso distorcido, vendo-se como uma espécie de profeta ou líder espiritual para seu enxame. Ele acredita que seu propósito divino é purgar os intrusos do mosteiro e proteger o local sagrado. Seus discursos são carregados de referências religiosas e fervor.
 
