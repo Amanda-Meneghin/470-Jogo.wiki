@@ -39,4 +39,4 @@ Para a fase 2, a escolha do verde escuro para as arvores representa vida e marro
 
 ## Jogabilidade
 
-Ao adentrar na floresta, um exercito de cabeça-seca irá enfrentar o protagonista, depois é direcionado a encontrar uma casa de barro, onde dentro dela se encontra o João de Barro, logo após o enfrentar vamos ao segundo cômodo onde encontramos o falcão o ultimo inimigo dessa fase.
+O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas, em seguida o João-de-Barro irá atacar usando uma mochila cheia de barro que está ligada a uma arma que será usado para o ataque, e o falcão irá ficar voando e no seu ataque avança para baixo focando no protagonista dando bicadas também. 
