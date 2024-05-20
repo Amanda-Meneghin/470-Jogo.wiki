@@ -40,4 +40,4 @@ Para a fase 1, a escolha do azul para a nascente representa serenidade e bege pa
 
 ## Jogabilidade
 
-O personagem é introduzido a sua primeira missão, em seguida é direcionado a falar com a capivara, que se torna sua aliada, juntos enfrentam o seu primeiro inimigo que são as rãs, e por fim sai da Nascente e adentra na floresta.
+A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimigos será um exercito de rãs escavadeiras que  iram atacar o protagonista batendo nele com sua pata, depois o jacaré que irá atacar com com sua boca dando mordidas.
