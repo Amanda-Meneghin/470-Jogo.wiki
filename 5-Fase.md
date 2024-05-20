@@ -37,8 +37,10 @@ Sabedoria Ancestral: Niviana é reverenciada por sua sabedoria e experiência, a
 
 "Nos momentos mais sombrios, a luz da sabedoria brilha mais intensamente."
 
-# Cenário
+## Cenário
 
 Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cinza trazendo um ambiente desanimado e severo, o vermelho nas camas intensifica a sensação de ansiedade mas ao mesmo tempo uma vivacidade, e o marrom para os bancos na área de lazer trazendo um pouco de conforto.
 
 ![Fase 5](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/d43764f0-86ee-4b59-9468-7042a51c34e0)
+
+## Jogabilidade
