@@ -40,5 +40,11 @@ Tirânico e Autoritário: Leandro é um líder tirânico que governa com punho d
 
 ![IMG_20240519_214059_014_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a85f83e5-52a3-4b92-875a-0399e759447b)
 
+Ceasa, um dos lugares mais movimentados de São Paulo.. vazio e abandonado? O que rolou aqui?
+
+## Paleta de cores
+* Moriqui será representado como marrom por significar companheirismo aos outros, mesmo sendo uma casca grossa ele é leal aos seus amigos.
+* Bugio sua cor será mais marrom escuro com algumas pelagens claras, igualmente o Moriqui, representado lealdade e devoção, mas também será mesmo que podemos confiar nesse primata?
+* Mico Leão Dourado, além de sua pelagem ser laranja com um dourado, ele representa a liderança e a superioridade entre eles, sua cor se destaca dos padrões marrons dos demais
 
 ## Jogabilidade
