@@ -39,3 +39,4 @@ Para a fase 1, a escolha do azul para a nascente representa serenidade e bege pa
 
 ![Fase 1](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/85d39fdd-91ad-426b-b39d-86d1a125dc43)
 
+## Jogabilidade
