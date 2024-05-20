@@ -18,6 +18,8 @@ Autoritário e Dominador: Enilvaldo exerce autoridade absoluta sobre a prisão e
 
 ### Alinea, a Leoa Desafiadora
 
+![](![IMG_20240520_075949_495_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a2b075be-7775-4b77-85aa-045c54139c9f))
+
 Alinea é uma leoa corajosa e destemida que serve como uma das subordinadas de Enilvaldo, o Elefante Albino, na prisão. Sua personalidade é marcada por uma mistura de independência, determinação e um senso forte de justiça.
 
 Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu próprio caminho em vez de se curvar à autoridade de Enilvaldo cegamente. Ela é corajosa e não tem medo de desafiar as ordens injustas do elefante quando necessário.
@@ -27,6 +29,8 @@ Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu pr
 "A verdadeira força está em proteger aqueles que não podem se proteger por si mesmos."
 
 ### Niviana, a Pantera Sábia
+
+![](![IMG_20240520_080024_051_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/7b7548f6-9c02-492a-8e17-ce901ca93602))
 
 Niviana é uma pantera negra imponente e sábia que atua como conselheira de Enilvaldo, o Elefante Albino, na prisão. Além disso, ela desempenha o papel de figura materna e mentora para Alinea, a Leoa Desafiadora. Sua personalidade é marcada por uma sabedoria profunda, compaixão e uma presença tranquila e reconfortante.
 
