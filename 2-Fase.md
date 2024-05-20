@@ -2,7 +2,7 @@ Fase 2: A segunda fase se passará no Parque Nascente do rio Tietê, um ambiente
 
 ## Personagens
 
-### Zeca Falcão
+### Zeca, O Falcão
 ![01a67eb7-168b-4ac7-a39b-d4d0b49d2a1b](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/f871962b-e9f3-422c-af3c-cd924880e7c3)
 
 Zeca, o Falcão, é o chefe da segunda fase do jogo, localizada no parque ao lado da nascente do Rio Tietê. Ele é um falcão humanoide astuto e imponente, que representa um desafio significativo para o protagonista. Sua personalidade combina características de astúcia, orgulho e ferocidade.
@@ -11,7 +11,7 @@ Arrogante e Orgulhoso: Zeca é extremamente orgulhoso de suas habilidades de voo
 
 "Você acha que pode me derrotar? Ridículo! Eu sou Zeca, o mestre dos ares!"
 
-### Cabeça Seca
+### Os Cabeça Seca
 ![f0d1a369-df10-4a7a-899f-e7c55043fe3c](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/eca95657-b451-4988-9f23-e1ba581236b4)
 
 As Aves Cabeça-Seca são um grupo de aves humanoides que servem como subordinadas leais a Zeca, o Falcão. Estas aves têm uma aparência distintiva e uma personalidade que reflete sua dedicação ao seu líder e sua eficácia em combate e patrulha.
