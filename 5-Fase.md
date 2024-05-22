@@ -31,8 +31,7 @@ Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu pr
 "A verdadeira força está em proteger aqueles que não podem se proteger por si mesmos."
 
 ### Niviana, a Pantera Sábia
-
-![IMG_20240520_080024_051_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/7b7548f6-9c02-492a-8e17-ce901ca93602)
+![](![IMG_20240522_192107_068_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1b46a4ee-6684-46c9-ade8-7952899d76d0))
 
 Pantera Negra é representada como uma pessoa forte, e o preto representa seu empoderamento e mistério, juntamente com branco de suas roupas que representa leveza e a paz de uma grande sabedoria
 
