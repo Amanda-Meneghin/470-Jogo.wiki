@@ -55,6 +55,7 @@ Fanático e Religioso: Beelze tem um fervor religioso distorcido, vendo-se como 
 
 As Sanguessugas iram grudar no protagonista drenando sua vida podendo ser tiradas do protagonista com o dash ou sendo mortas, A centopeia terá movimentos erráticos podem paralisar o protagonista além de poder atacar com suas patas e por fim o Bluelze ficara parindo outras moscas para atacar o protagonista podendo ser morto para eliminar o enxame inteiro.     
 
+## Link Da Fase
 [Fase 3](https://drive.google.com/drive/folders/1SEa-q69adV-Habu3n1luYpsajNEhXYR0)
-# Link Jogo
+
 
