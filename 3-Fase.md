@@ -14,6 +14,87 @@ Diligente e Vigilante: A Centopeia Sentinela é extremamente diligente em sua fu
 
 "Nenhum intruso passará enquanto eu estiver aqui."
 
+### Script Sentopeia Sentinela
+
+Foi Criado o Script TiroSentinela
+Este este script implementa um sistema de tiro automático em uma sentinela, que atira em intervalos regulares na direção do jogador.
+
+Segue codigo comentado
+
+public class Tirosentinela : MonoBehaviour
+{
+    // Prefab do projétil que será instanciado
+    public GameObject projectilePrefab;
+    
+    // Intervalo de tempo (em segundos) entre cada tiro
+    public float fireRate = 2.0f;
+    
+    // Velocidade do projétil
+    public float projectileSpeed = 10.0f;
+    
+    // Ponto de origem do projétil (posição e rotação)
+    public Transform firePoint;
+
+    // Referência ao jogador
+    private Transform player;
+    
+    // Tempo para o próximo tiro
+    private float nextFireTime = 0f;
+
+    // Método Start é chamado uma vez quando o script é ativado
+    void Start()
+    {
+        // Encontrar o jogador pelo tag "Player"
+        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+        if (playerObject != null)
+        {
+            // Se o jogador for encontrado, obter sua transformação
+            player = playerObject.transform;
+        }
+    }
+
+    // Método Update é chamado uma vez por frame
+    void Update()
+    {
+        // Verificar se o jogador foi encontrado e se é hora de atirar
+        if (player != null && Time.time > nextFireTime)
+        {
+            // Chamar o método para atirar o projétil
+            FireProjectile();
+            
+            // Atualizar o tempo para o próximo tiro
+            nextFireTime = Time.time + fireRate;
+        }
+    }
+
+    // Método para instanciar e disparar o projétil
+    void FireProjectile()
+    {
+        // Criar o projétil na posição e rotação do ponto de tiro
+        GameObject projectile = Instantiate(projectilePrefab, firePoint.position, firePoint.rotation);
+
+        // Obter o componente Rigidbody do projétil para aplicar física
+        Rigidbody rb = projectile.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            // Calcular a direção do projétil em direção ao jogador
+            Vector3 direction = (player.position - firePoint.position).normalized;
+
+            // Definir a velocidade do projétil na direção do jogador
+            rb.velocity = direction * projectileSpeed;
+
+            // Destruir o projétil após 5 segundos para não ocupar memória indefinidamente
+            Destroy(projectile, 5.0f);
+        }
+        else
+        {
+            // Exibir um erro no console se o projétil não tiver um componente Rigidbody
+            Debug.LogError("O prefab do projétil não tem um componente Rigidbody anexado.");
+        }
+    }
+}
+
+
 ### Sanguessugas do Foso
 
 ![IMG_20240517_105727_267_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/c3dc08cf-7182-4275-8d6d-09a8f323928e)
