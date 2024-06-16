@@ -8,7 +8,11 @@ https://drive.google.com/file/d/1CNASDfkcDaCMhRF1oMF2eLQHLpFZmyMW/view?usp=shari
 
 https://youtu.be/lU5y5rB1Pio
 
-## Assets Que Utilizamos.
+## Protagonista 
+
+Utilizamos um asset para a movimentação do personagem.
+
+![WhatsApp Image 2024-06-16 at 12 03 04](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/df820c5a-b776-43f2-9d6f-72528bfb4a4a)
 
 ## Personagens
 
@@ -253,7 +257,28 @@ public class MultiplicacaoPerseguicao : MonoBehaviour
 
  Mosteiro de são bento um missa linda, que esconde bichos sombrios, história macabra e que nem todo enviado por jesus é uma pessoa boa.
 
+## Montagem Do Cenario.
+
+Utilizamos os seguintes assets para a ambientação e cenário
+
+![WhatsApp Image 2024-06-16 at 12 05 21](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/a5aa1184-584a-45e3-ae18-ac95ed64fd11)
+
+![WhatsApp Image 2024-06-16 at 12 05 04](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/160313cb-965f-4ee0-81a6-f3efa173253d)
+
+![WhatsApp Image 2024-06-16 at 12 03 13](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/a2065a9f-a610-4140-ab7c-f773930c8ced)
+
+![WhatsApp Image 2024-06-16 at 12 04 52](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/bc9af54c-b6be-4a5b-bcf9-8cc6cec82478)
+
+![WhatsApp Image 2024-06-16 at 12 03 42](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/48bd8f6c-5c22-4545-b571-a878b7e02b14)
+
+![WhatsApp Image 2024-06-16 at 12 03 32](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/dd5b9232-d942-4520-8426-9cdf5adbf4ba)
+
+![WhatsApp Image 2024-06-16 at 12 03 24](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/e41d8301-d1d4-4b45-acdf-20a8ffc94e5f)
+
+![WhatsApp Image 2024-06-16 at 12 04 38](https://github.com/Amanda-Meneghin/470-Jogo/assets/128325280/4ba55b20-f67f-4872-bd3a-699b768d69f1)
+
 ## Paleta De Cores 
+
 * Centopéia será representada pela cor vermelha escura, uma cor atraente porém de alerta e demonstrar que nem todos que pregam são boas pessoas, pois vermelho seria a cor do pecado.
 * Sanguessuga será representada por preto e roxo, algo sobrenatural, e que também faz a apologia ao mal e a hipocrisia do dízimo
 * Mosca, o Boss forte será representado por preto e cinza, e suas larvas serão amarelas. Para conduzir com alerta ao jogador e por eles serem sagrados e entidades divinas para a igreja.
