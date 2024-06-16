@@ -1,5 +1,9 @@
 Fase 3: A terceira fase se passará no Mosteiro de São Bento, onde terá um ambiente mais sombrio com insetos mutantes assustadores. Os animais que utilizaremos serão o Mosca, a Sanguessuga e a Centopeia, sendo o Mosca o mini boss da fase. A música que incluiremos nesta fase será 'Catedrais em Chamas' do Plastique Noir. Essa música foi escolhida para se adequar ao ambiente religioso corrompido do mosteiro e faz uma analogia às chamas sobre a catedral, criando uma atmosfera ainda mais sinistra e intensa para a jogabilidade.
 
+## Link Do Drive para Clonar.
+
+## Link Do Projeto Funcionando.
+
 ## Personagens
 
 ### Centopeia Sentinela
@@ -248,6 +252,10 @@ public class MultiplicacaoPerseguicao : MonoBehaviour
 * Sanguessuga será representada por preto e roxo, algo sobrenatural, e que também faz a apologia ao mal e a hipocrisia do dízimo
 * Mosca, o Boss forte será representado por preto e cinza, e suas larvas serão amarelas. Para conduzir com alerta ao jogador e por eles serem sagrados e entidades divinas para a igreja.
 * A igreja terá sua ambientação mórbida, com cores neutras e frias, representado o terror e suspense que nessa fase aguarda.
+
+## Mecanicas que seram Adicionadas
+
+Serão adicionadas mecânicas de morte para o personagem, incluindo uma barra de vida visível na tela, além de uma forma de derrotar os chefes.
 
 ## Jogabilidade
 
