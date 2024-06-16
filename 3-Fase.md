@@ -112,6 +112,46 @@ Este este script implementa um sistema de movimentacao automatica nas Sanguessug
 
 Segue codigo comentado
 
+public class MoveCube : MonoBehaviour
+{
+    // Velocidade de movimento do cubo
+    public float speed = 2.0f; 
+    
+    // Distância de movimento para cada lado
+    public float distance = 3.0f; 
+
+    // Posição inicial do cubo
+    private Vector3 startPos;
+    
+    // Indica se o cubo está se movendo para a direita
+    private bool movingRight = true;
+
+    // Método Start é chamado uma vez quando o script é ativado
+    void Start()
+    {
+        // Salva a posição inicial do cubo
+        startPos = transform.position;
+    }
+
+    // Método Update é chamado uma vez por frame
+    void Update()
+    {
+        // Calcula a nova posição alvo com base na direção atual de movimento
+        Vector3 targetPos = startPos + (movingRight ? Vector3.right : Vector3.left) * distance;
+
+        // Move o cubo em direção à posição alvo
+        transform.position = Vector3.MoveTowards(transform.position, targetPos, speed * Time.deltaTime);
+
+        // Verifica se o cubo chegou perto o suficiente da posição alvo
+        if (Vector3.Distance(transform.position, targetPos) < 0.01f)
+        {
+            // Inverte a direção de movimento
+            movingRight = !movingRight;
+        }
+    }
+}
+
+
 
 ### Bluelze, A Mosca
 
@@ -125,6 +165,77 @@ Fanático e Religioso: Beelze tem um fervor religioso distorcido, vendo-se como 
 "Vocês ousam profanar este santuário? Serão purificados pela fúria do enxame!"
 
 "Eu sou o escolhido, o líder divino deste lugar sagrado. Preparem-se para o julgamento!"
+
+### Script Bluelze 
+
+MultiplicacaoPerseguicao
+
+Este script em Unity multiplica objetos seguindo o jogador e os movimentando em sua direção.
+
+public class MultiplicacaoPerseguicao : MonoBehaviour
+{
+    // Prefab do objeto a ser multiplicado
+    public GameObject objectPrefab;
+
+    // Intervalo entre as duplicações dos objetos
+    public float spawnRate = 5.0f;
+
+    // Velocidade de movimento dos objetos multiplicados
+    public float moveSpeed = 5.0f;
+
+    // Referência ao jogador
+    private Transform player;
+
+    // Método Start é chamado uma vez quando o script é ativado
+    void Start()
+    {
+        // Encontra o jogador pelo tag "Player"
+        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+        if (playerObject != null)
+        {
+            player = playerObject.transform;
+        }
+
+        // Inicia a rotina de multiplicação de objetos
+        StartCoroutine(MultiplyObjects());
+    }
+
+    // Método Update é chamado uma vez por frame
+    void Update()
+    {
+        // Obtém todos os objetos com a tag "Follower"
+        GameObject[] objects = GameObject.FindGameObjectsWithTag("Follower");
+        foreach (GameObject obj in objects)
+        {
+            // Verifica se o jogador foi encontrado
+            if (player != null)
+            {
+                // Calcula a direção em direção ao jogador
+                Vector3 direction = (player.position - obj.transform.position).normalized;
+
+                // Move o objeto na direção do jogador com a velocidade especificada
+                obj.transform.position += direction * moveSpeed * Time.deltaTime;
+            }
+        }
+    }
+
+    // Corotina para multiplicar objetos em intervalos regulares
+    IEnumerator MultiplyObjects()
+    {
+        while (true)
+        {
+            // Espera pelo intervalo especificado antes de instanciar um novo objeto
+            yield return new WaitForSeconds(spawnRate);
+
+            // Instancia um novo objeto com base no prefab definido
+            GameObject newObject = Instantiate(objectPrefab, transform.position, transform.rotation);
+
+            // Define a tag do novo objeto como "Follower"
+            newObject.tag = "Follower";
+        }
+    }
+}
+
 
 ## Cenario
 
