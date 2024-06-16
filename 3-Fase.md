@@ -107,6 +107,12 @@ Vorazes e Insaciáveis: As Sanguessugas do Foso têm uma fome insaciável. Elas 
 
 "As águas escuras escondem predadores famintos, prontos para drenar a vida dos incautos."
 
+### Script Sanguessugas do Foso
+Este este script implementa um sistema de movimentacao automatica nas Sanguessugas do Foso.
+
+Segue codigo comentado
+
+
 ### Bluelze, A Mosca
 
 ![IMG_20240517_105723_640_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/2ae9f77e-c8fe-46e3-8eeb-118ebcd085bf)
