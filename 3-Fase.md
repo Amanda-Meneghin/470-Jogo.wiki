@@ -4,6 +4,8 @@ Fase 3: A terceira fase se passará no Mosteiro de São Bento, onde terá um amb
 
 ## Link Do Projeto Funcionando.
 
+## Assets Que Utilizamos.
+
 ## Personagens
 
 ### Centopeia Sentinela
