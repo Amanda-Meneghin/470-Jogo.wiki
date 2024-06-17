@@ -46,3 +46,6 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 
 ## Link do Vídeo
 - [Cena2](https://youtu.be/mpMgRdMsUQA?si=yzCGaH1JT5-1lSCk)
+
+## Código
+![Codigo](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/825e468b-11d8-41f1-8465-305b9653ddfa))
