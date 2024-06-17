@@ -47,3 +47,6 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
 
 ## Link do vídeo
 - [Cena1](https://youtu.be/Y3lMpQTpYkk?si=j0dQIWVXpQYSFTYY)
+
+## Código 
+![](![Codigo](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/825e468b-11d8-41f1-8465-305b9653ddfa))
