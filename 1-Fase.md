@@ -42,5 +42,8 @@ Para a fase 1, a escolha do azul para a nascente representa serenidade e bege pa
 
 A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimigos será um exercito de rãs escavadeiras que  iram atacar o protagonista batendo nele com sua pata, depois o jacaré que irá atacar com com sua boca dando mordidas.
 
-## Link da Fase
+## Link do Drive
 - [Fase 1](https://drive.google.com/file/d/1d9L_s76NRZ5EMrwRgL1Hwwxlu3-eEVV7/view?usp=drive_link)
+
+## Link do vídeo
+- [Cena1](https://youtu.be/Y3lMpQTpYkk?si=j0dQIWVXpQYSFTYY)
