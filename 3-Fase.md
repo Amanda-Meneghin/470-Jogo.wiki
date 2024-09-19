@@ -295,7 +295,9 @@ Serão adicionadas mecânicas de morte para o personagem, incluindo uma barra de
 
 ## Jogabilidade
 
-As Sanguessugas iram grudar no protagonista drenando sua vida podendo ser tiradas do protagonista com o dash ou sendo mortas, A centopeia terá movimentos erráticos podem paralisar o protagonista além de poder atacar com suas patas e por fim o Bluelze ficara parindo outras moscas para atacar o protagonista podendo ser morto para eliminar o enxame inteiro.     
+As Sanguessugas iram grudar no protagonista drenando sua vida podendo ser tiradas do protagonista com o dash ou sendo mortas, A centopeia terá movimentos erráticos podem paralisar o protagonista além de poder atacar com suas patas e por fim o Bluelze ficara parindo outras moscas para atacar o protagonista podendo ser morto para eliminar o enxame inteiro. 
+
+### Scripts Padrões
 
 ## Script Troca de cena
 
