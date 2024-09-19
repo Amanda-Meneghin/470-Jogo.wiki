@@ -4,7 +4,7 @@ Fase 5: A fase final do jogo se passa na Etec basilides de godoy que dentro do j
 
 ### Enilvaldo, o Elefante Albino
 
-![05237c22-8c28-4ef9-8da0-82138bbab4ca](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/1d58e0eb-5bc3-4e07-af04-5a5ecaa96c4b)
+![pixil-gif-drawing](https://github.com/user-attachments/assets/e0777b72-c635-40c7-b1de-7708f2ace0f0)
 
 Enivaldo é um elefante albino com olhos vermelhos. A escolha do branco como cor principal para ele, e o vermelho como um detalhe nos olhos, deve-se à frequente utilização do branco como um tom neutro que pode realçar outras cores ao seu redor. O vermelho foi escolhido como um detalhe nos olhos para destacar-se em meio ao branco e transmitir uma sensação de elegância, ao mesmo tempo em que cria uma aura ameaçadora, pois ele será o último inimigo do jogo.
 
@@ -18,7 +18,7 @@ Autoritário e Dominador: Enilvaldo exerce autoridade absoluta sobre a prisão e
 
 ### Alinea, a Leoa Desafiadora
 
-![IMG_20240520_075949_495_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a2b075be-7775-4b77-85aa-045c54139c9f)
+![pixil-gif-drawing (1)](https://github.com/user-attachments/assets/bcbeee2e-153b-4ad4-8cb5-1939785e67da)
 
 Leoa terá paletas amarelos/laranjas representado a leveza e criatividade que ela representa para os outros
 
@@ -32,7 +32,7 @@ Independente e Corajosa: Alinea é uma líder natural, que prefere seguir seu pr
 
 ### Niviana, a Pantera Sábia
 
-![IMG_20240522_192107_068_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1b46a4ee-6684-46c9-ade8-7952899d76d0)
+![pixil-gif-drawing](https://github.com/user-attachments/assets/9189e184-8894-45e7-b716-cdea3cd0f961)
 
 Pantera Negra é representada como uma pessoa forte, e o preto representa seu empoderamento e mistério, juntamente com branco de suas roupas que representa leveza e a paz de uma grande sabedoria
 
