@@ -297,5 +297,160 @@ Serão adicionadas mecânicas de morte para o personagem, incluindo uma barra de
 
 As Sanguessugas iram grudar no protagonista drenando sua vida podendo ser tiradas do protagonista com o dash ou sendo mortas, A centopeia terá movimentos erráticos podem paralisar o protagonista além de poder atacar com suas patas e por fim o Bluelze ficara parindo outras moscas para atacar o protagonista podendo ser morto para eliminar o enxame inteiro.     
 
+## Script Troca de cena
+
+using UnityEngine;
+
+using UnityEngine.SceneManagement;  // Necessário para carregar cenas
+
+public class SceneChangerOnDestroy : MonoBehaviour
+
+    public GameObject mosquinha;  // Referência ao gameObject "Mosquinha"
+    public string sceneName = "ceasa";  // Nome da cena que será carregada
+
+    void Update()
+    {
+        // Verifica se o objeto "Mosquinha" foi destruído
+        if (mosquinha == null)
+        {
+            ChangeScene();  // Chama a função para mudar de cena
+        }
+    }
+
+    // Função que troca para a cena Ceasa
+    void ChangeScene()
+    {
+        SceneManager.LoadScene(sceneName);
+    }
+
+## Script Ataque do player 
+
+using UnityEngine;
+
+public class PlayerAttack : MonoBehaviour
+
+{
+    public int attackDamage = 20; // Dano que o ataque do jogador causa
+
+    public float attackRange = 10f; // Distância do ataque do jogador
+
+    public LayerMask inimigo; // Camada do inimigo
+
+    void Update()
+    {
+        // Se o jogador apertar o botão de ataque (botão esquerdo do mouse, por exemplo)
+        if (Input.GetButtonDown("Fire1"))
+        {
+            Attack();
+                    }
+    }
+
+    void Attack()
+    {
+        // Raio lançado da posição do jogador para frente, simulando o ataque
+
+        RaycastHit hit;
+
+        Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+
+        //  if (Physics.Raycast(transform.position, transform.forward, out hit, attackRange, inimigo))
+
+        if (Physics.Raycast(ray,out  hit, attackRange,inimigo))
+        {
+            // Verifica se o inimigo foi atingido
+
+            EnemyHealth enemyHealth = hit.collider.GetComponent<EnemyHealth>();
+
+            Debug.DrawRay(transform.position, transform.forward, Color.green);
+
+            if (enemyHealth != null)
+            {
+                // Causa dano ao inimigo
+                enemyHealth.TakeDamage(attackDamage);
+                Debug.Log("Inimigo atacado!");
+            }
+        }
+        else
+        {
+            Debug.Log("Nenhum inimigo no alcance do ataque.");
+        }
+    }
+
+## Script Vida player
+
+using UnityEngine;
+
+public class PlayerHealth : MonoBehaviour
+{
+    public int maxHealth = 100; // Vida máxima do jogador
+    
+    private int currentHealth; // Vida atual do jogador
+
+    void Start()
+    {
+        // Ao iniciar o jogo, a vida do player é cheia
+        currentHealth = maxHealth;
+    }
+
+    // Método para causar dano ao jogador
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log("Player tomou " + damage + " de dano. Vida restante: " + currentHealth);
+
+        // Se a vida do jogador chegar a 0, ele morre
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+
+    // Método para matar o jogador
+    void Die()
+    {
+        Debug.Log("O jogador morreu!");
+       
+    }
+
+## Script Vida inimigo
+
+using UnityEngine;
+
+public class EnemyHealth : MonoBehaviour
+{
+    public int maxHealth = 50;  // Vida máxima do inimigo
+    private int currentHealth;  // Vida atual do inimigo
+
+    
+    void Start()
+    {
+        // Inicializa a vida do inimigo com a vida máxima
+        currentHealth = maxHealth;
+    }
+
+    // Função chamada para o inimigo receber dano
+    public void TakeDamage(int damageAmount)
+    {
+        currentHealth -= damageAmount;
+        Debug.Log(gameObject.name + " recebeu " + damageAmount + " de dano. Vida atual: " + currentHealth);
+
+        // Se a vida cair a 0 ou menos, o inimigo morre
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    // Função chamada quando o inimigo morre
+    void Die()
+    {
+        Debug.Log(gameObject.name + " morreu!");
+
+        // Destrói o objeto inimigo
+        Destroy(gameObject);
+    }
+
+
 
 
