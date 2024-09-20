@@ -52,4 +52,52 @@ Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cin
 
 ## Jogabilidade
 
-O enivaldo irá atacar dando um dash correndo em direção ao protagonista e junto Alinea ficará perto para dar ataques corpo a corpo, enquanto Niviana ficará dando conselhos de ataques para eles, se aproximando e afastando rapidamente.
+O Enivaldo irá atacar dando um dash correndo em direção ao protagonista e junto Alinea ficará perto para dar ataques corpo a corpo, enquanto Niviana ficará dando conselhos de ataques para eles, se aproximando e afastando rapidamente.
+
+## Códigos
+
+### Vida do Inimigo
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log($"{gameObject.name} has died!");       
+        Destroy(gameObject); // Destrói o objeto após a morte
+    }
+
+### Movimento do Inimigo
+
+    void Update()
+    {
+        Move();
+    }
+
+    void Move()
+    {
+        if (waypoints.Length == 0)
+            return;
+
+        transform.position = Vector2.MoveTowards(transform.position, waypoints[waypointIndex].position, speed * Time.deltaTime);
+
+        if (Vector2.Distance(transform.position, waypoints[waypointIndex].position) < 0.1f)
+        {
+            waypointIndex = (waypointIndex + 1) % waypoints.Length;
+        }
+    }
+
+
