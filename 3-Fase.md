@@ -380,12 +380,11 @@ public class PlayerAttack : MonoBehaviour
 
 ## Script Vida player
 
-using UnityEngine;
+using UnityEngine.SceneManagement; // Necessário para recarregar a cena
 
 public class PlayerHealth : MonoBehaviour
 {
     public int maxHealth = 100; // Vida máxima do jogador
-    
     private int currentHealth; // Vida atual do jogador
 
     void Start()
@@ -407,13 +406,36 @@ public class PlayerHealth : MonoBehaviour
         }
     }
 
-
     // Método para matar o jogador
     void Die()
     {
         Debug.Log("O jogador morreu!");
-       
+        // Reinicia a fase após 2 segundos da morte do jogador
+        Invoke("RestartLevel", 2f);
     }
+
+    // Método para reiniciar a fase
+    void RestartLevel()
+    {
+        // Recarrega a cena atual
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    // Detecta colisão com objetos
+    void OnCollisionEnter(Collision collision)
+    {
+        // Verifica se o objeto com o qual o player colidiu tem a tag "bolamosca".
+        if (collision.gameObject.CompareTag("bolamosca"))
+        {
+            TakeDamage(10); // Causa 10 de dano ao jogador
+
+            // Destrói o objeto com a tag "bolamosca" após a colisão
+            Destroy(collision.gameObject);
+        }
+    }
+
+## Script para tocar as musicas do jogo
+
 
 ## Script Vida inimigo
 
