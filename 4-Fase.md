@@ -10,7 +10,7 @@ Fase 4: A quarta fase se passará no Ceasa, onde será um ambiente deserto com a
 
 ### Marcelo, o Moriqui Traiçoeiro
 
-![IMG_20240517_105655_628 (1) (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/05d10207-9c07-438d-9ce2-dc7c0b827ea0)
+![Screenshot 2024-09-19 220054](https://github.com/user-attachments/assets/f6e144fb-5ef4-43c2-b686-b2bbe667232c)
 
 Marcelo é um moriqui do norte que se apresenta como um aliado em potencial para o jogador, mas na verdade é um traidor que pretende entregá-los a Leandro, o Mico-Leão Dourado. Sua personalidade é astuta, manipuladora e cheia de ressentimento.
 
@@ -22,7 +22,7 @@ Astuto e Manipulador: Marcelo é extremamente astuto e habilidoso em manipular o
 
 ### Bruno, o Bugio
 
-![IMG_20240517_105655_628 (1) (2).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/605801f6-37b8-4064-be48-883a46de7c6f)
+![Screenshot 2024-09-19 220209](https://github.com/user-attachments/assets/b5e32baf-7290-437e-a5ac-d804abf6840c)
 
 Bruno é um bugio que serve como um dos subordinados mais maltratados e temidos por Leandro, o Mico-Leão Dourado. Sua personalidade reflete uma mistura de medo, submissão e uma necessidade desesperada de sobrevivência em um ambiente dominado pelo tirano e ele tambem submete seus filhotes a obedecer as ordens de Leandro.
 
@@ -34,7 +34,7 @@ Aterrorizado e Submisso: Bruno vive em constante medo da ira de Leandro. Ele apr
 
 ###  Leandro, o Mico-Leão Dourado
 
-![IMG_20240517_105655_628 (1) (3).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a9890720-dbc0-4811-89d0-cf38e8eae247)
+![Screenshot 2024-09-19 220137](https://github.com/user-attachments/assets/a86390e0-5dec-40ad-b257-3354cbebbb2a)
 
 Leandro, o Mico-Leão Dourado, é o temível chefe da quarta fase do jogo, que se passa no ambiente árido e velho oeste do Ceasa. Ele é um líder cruel e calculista, que exerce seu poder sobre os outros macacos através do medo e da intimidação, além de usar uma poderosa bazuca como arma.
 
