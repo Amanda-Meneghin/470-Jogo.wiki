@@ -16,6 +16,8 @@ Arrogante e Orgulhoso: Zeca é extremamente orgulhoso de suas habilidades de voo
 ### Os Cabeça Seca
 ![f0d1a369-df10-4a7a-899f-e7c55043fe3c](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/eca95657-b451-4988-9f23-e1ba581236b4)
 
+![sprite_CbeçaSeca0](https://github.com/user-attachments/assets/0e42ecf4-6ff8-4821-b02a-e36c3913cc57)
+
 As Aves Cabeça-Seca são um grupo de aves humanoides que servem como subordinadas leais a Zeca, o Falcão. Estas aves têm uma aparência distintiva e uma personalidade que reflete sua dedicação ao seu líder e sua eficácia em combate e patrulha.
 
 Disciplinadas e Leais: As Aves Cabeça-Seca são extremamente leais a Zeca. Elas seguem suas ordens com precisão militar e têm um forte senso de disciplina. Sua lealdade é inquestionável, e elas estão dispostas a sacrificar-se para proteger seu líder e seu território.
