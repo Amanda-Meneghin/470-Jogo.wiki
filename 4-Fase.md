@@ -44,7 +44,7 @@ Tirânico e Autoritário: Leandro é um líder tirânico que governa com punho d
 
 ## Cenario
 
-![IMG_20240519_214059_014_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/a85f83e5-52a3-4b92-875a-0399e759447b)
+![Screenshot 2024-09-19 220443](https://github.com/user-attachments/assets/7e90c51d-c329-4cab-bc87-0dde94e52379)
 
 Ceasa, um dos lugares mais movimentados de São Paulo..ficou vazio e abandonado? O que rolou aqui?
 
