@@ -8,6 +8,8 @@ Usamos roxo para a roupa inteira dele, para transmitir a sensação de criativid
 
 ![438d5503-bb31-4a48-9be4-4fc3e42fbecb](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/853a9974-c771-4fed-bb44-34e48e89fec3)
 
+![sprite_0](https://github.com/user-attachments/assets/fd01ceba-a3ef-4af9-b500-bfdc54401f71)
+
 ## Personalidade
 
 Tilapio é um herói improvável, uma tilápia corajosa e determinada que se destaca como protagonista do jogo. Sua personalidade é marcada por uma mistura única de coragem, inteligência e uma determinação inabalável.
