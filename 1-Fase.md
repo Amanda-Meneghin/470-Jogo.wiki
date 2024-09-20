@@ -17,7 +17,9 @@ Astuto e Estratégico: Jaca é extremamente inteligente e conhecido por sua habi
 ### rã escavadeira
 ![867b1b75-4449-488c-8286-0ccb7ba4e080](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/038f4ca6-84b8-4693-ab7f-925380d8ad93)
 
-As Ras Escavadeiras são um grupo de rãs humanoides, ferozmente leais a Jaca, que servem como seus principais subordinados e operários na nascente do Rio Tietê. Elas desempenham um papel crucial na defesa do território e na execução dos planos de Jaca.
+![sprite_0](https://github.com/user-attachments/assets/9783b6db-bfea-475e-86c0-154e589df2a9)
+
+As Rãs Escavadeiras são um grupo de rãs humanoides, ferozmente leais a Jaca, que servem como seus principais subordinados e operários na nascente do Rio Tietê. Elas desempenham um papel crucial na defesa do território e na execução dos planos de Jaca.
 
 Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. Elas têm uma forte ética de trabalho e são conhecidas por sua habilidade em cavar e escavar terrenos difíceis, criando túneis e armadilhas que protegem a base de Jaca. Nada as detém quando têm uma tarefa a cumprir.
 
