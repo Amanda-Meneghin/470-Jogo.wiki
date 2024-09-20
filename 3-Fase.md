@@ -23,7 +23,7 @@ Utilizamos um asset para a movimentação do personagem.
 
 ### Centopeia Sentinela
 
-![IMG_20240517_105716_117_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/4fa09877-8306-4c8a-a5e4-514f476858e0)
+![Screenshot 2024-09-19 214305](https://github.com/user-attachments/assets/12223378-3213-4bb7-b3a2-f8f7d0745092)
 
 A Centopeia Sentinela é a guardiã imponente da entrada do Mosteiro de São Bento. Sua presença é tanto uma barreira física quanto um desafio psicológico para qualquer intruso que se aproxime. Com um comportamento meticuloso e protetor, ela é um obstáculo formidável para o protagonista.
 
@@ -116,7 +116,8 @@ public class Tirosentinela : MonoBehaviour
 
 ### Sanguessugas do Foso
 
-![IMG_20240517_105727_267_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/c3dc08cf-7182-4275-8d6d-09a8f323928e)
+![Screenshot 2024-09-19 214512](https://github.com/user-attachments/assets/c2652857-81c8-416b-998a-20e1862acf11)
+
 
 As Sanguessugas do Foso são criaturas sinistras e implacáveis que habitam as águas escuras ao redor do Mosteiro de São Bento. Com um comportamento predatório e uma lealdade cega a Beelze, elas representam um perigo constante para qualquer intruso que tente atravessar o foso.
 
@@ -174,8 +175,7 @@ public class MoveCube : MonoBehaviour
 
 ### Bluelze, A Mosca
 
-![IMG_20240517_105723_640_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/2ae9f77e-c8fe-46e3-8eeb-118ebcd085bf)
-![IMG_20240517_105720_344_LL (1).jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/8d71eb3e-ec78-4224-9ad3-8c1aca86c1d7)
+![Screenshot 2024-09-19 214407](https://github.com/user-attachments/assets/f93eaaa9-d349-4d1d-8452-75963be60859)
 
 Bluelze é um mutante que lidera um enxame de moscas e serve como o chefe da terceira fase do jogo, localizada no Mosteiro de São Bento. Ele tem uma presença aterrorizante e uma personalidade que combina fanatismo religioso, crueldade e astúcia.
 
