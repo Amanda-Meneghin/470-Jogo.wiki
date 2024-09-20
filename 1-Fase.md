@@ -30,6 +30,8 @@ Diligentes e Trabalhadoras: As Ras Escavadeiras são incansáveis e dedicadas. E
 ### Cap, a capivara
 ![608fbd64-050e-4527-b7b5-52181c723af2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3ec2a2db-62da-42b9-8c0a-d99ee27875fb)
 
+![sprite_0](https://github.com/user-attachments/assets/be32dc88-15fe-4d43-915a-b58deda2ab82)
+
 Cap é uma capivara sábia e amigável que se torna uma aliada valiosa para o protagonista do jogo. Sua personalidade combina características de lealdade, inteligência e bondade, tornando-a um companheiro confiável e essencial durante a aventura.
 
 Sábia e Conhecedora: Cap tem um vasto conhecimento sobre o ecossistema do Rio Tietê e seus arredores. Ela conhece bem as plantas, os animais, e os segredos das águas e florestas, oferecendo conselhos úteis e estratégias para o protagonista superar os desafios.
