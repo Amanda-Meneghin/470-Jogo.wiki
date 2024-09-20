@@ -27,6 +27,8 @@ Disciplinadas e Leais: As Aves Cabeça-Seca são extremamente leais a Zeca. Elas
 ### Jão, o João-de-Barro
 ![45255915-3a4b-4ed6-a0e6-358868446176](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/3354da9b-2271-4722-aaeb-18ed7709365e)
 
+![sprite_joão00](https://github.com/user-attachments/assets/8ec3783f-2622-4d89-a664-77ea3e49f76e)
+
 Jão, o João-de-Barro, é o guardião leal da sala de Zeca, o Falcão. Ele é uma figura respeitada por sua inteligência, dedicação e habilidades de construção. A personalidade de Jão reflete um equilíbrio entre um artesão meticuloso e um guerreiro determinado.
 
 Diligente e Meticuloso: Jão é extremamente diligente em suas tarefas. Como um João-de-Barro, ele tem um talento natural para construção e arquitetura, criando estruturas complexas e seguras para proteger a sala de Zeca. Sua atenção aos detalhes é impecável, garantindo que cada tijolo e cada parede estejam perfeitos.
@@ -51,5 +53,163 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 ## Link do Vídeo
 - [Cena2](https://youtu.be/mpMgRdMsUQA?si=yzCGaH1JT5-1lSCk)
 
-## Código
-![Codigo](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/825e468b-11d8-41f1-8465-305b9653ddfa))
+## Códigos
+
+### Movimentação do Personagem
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();  // Obtém o componente Rigidbody2D
+    }
+
+    void Update()
+    {
+        // Movimento horizontal
+        float moveInput = Input.GetAxis("Horizontal");
+        rb.velocity = new Vector2(moveInput * moveSpeed, rb.velocity.y);
+
+        // Pulo
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        {
+            rb.AddForce(new Vector2(0f, jumpForce), ForceMode2D.Impulse);
+            isGrounded = false;
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        // Verifica se o personagem está colidindo com o chão para permitir o pulo novamente
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = true;
+        }
+    }
+
+### Vida do Personagem
+
+    void Start()
+    {
+        // Ao iniciar o jogo, a vida do player é cheia
+        currentHealth = maxHealth;
+    }
+
+    // Método para causar dano ao jogador
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log("Player tomou " + damage + " de dano. Vida restante: " + currentHealth);
+
+        // Se a vida do jogador chegar a 0, ele morre
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    // Método para curar o jogador
+    public void Heal(int healingAmount)
+    {
+        currentHealth += healingAmount;
+
+        // Impede que a vida exceda o máximo
+        if (currentHealth > maxHealth)
+        {
+            currentHealth = maxHealth;
+        }
+
+        Debug.Log("Player foi curado em " + healingAmount + ". Vida atual: " + currentHealth);
+    }
+
+    // Método para matar o jogador
+    void Die()
+    {
+        Debug.Log("O jogador morreu!");
+        // Aqui você pode implementar o que acontece quando o jogador morre, como reiniciar o jogo ou exibir uma tela de Game Over
+    }
+
+### Ataque do Personagem 
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            Attack();
+        }
+    }
+
+    void Attack()
+    {
+        Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
+
+        foreach (Collider2D enemy in hitEnemies)
+        {
+            enemy.GetComponent<EnemyHealth>().TakeDamage(attackDamage);
+        }
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        if (attackPoint == null)
+            return;
+
+        Gizmos.DrawWireSphere(attackPoint.position, attackRange);
+    }
+
+### Movimento do Inimigo
+
+    void Update()
+    {
+        Move();
+    }
+
+    void Move()
+    {
+        if (waypoints.Length == 0)
+            return;
+
+        transform.position = Vector2.MoveTowards(transform.position, waypoints[waypointIndex].position, speed * Time.deltaTime);
+
+        if (Vector2.Distance(transform.position, waypoints[waypointIndex].position) < 0.1f)
+        {
+            waypointIndex = (waypointIndex + 1) % waypoints.Length;
+        }
+    }
+
+### Ataque do Inimigo
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerHealth playerHealth = collision.gameObject.GetComponent<PlayerHealth>();
+            if (playerHealth != null)
+            {
+                playerHealth.TakeDamage(damage);
+            }
+        }
+    }
+
+### Vida do Inimigo
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log($"{gameObject.name} has died!");       
+        Destroy(gameObject); // Destrói o objeto após a morte
+    }
+
