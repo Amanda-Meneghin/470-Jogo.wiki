@@ -436,7 +436,28 @@ public class PlayerHealth : MonoBehaviour
 
 ## Script para tocar as musicas do jogo
 
+using UnityEngine;
 
+public class AudioLoop : MonoBehaviour
+{
+    public AudioClip audioClip;  // Referência ao arquivo de áudio
+    private AudioSource audioSource;  // Referência ao componente AudioSource
+
+    void Start()
+    {
+        // Adiciona o componente AudioSource se não existir
+        audioSource = gameObject.AddComponent<AudioSource>();
+
+        // Atribui o áudio ao AudioSource
+        audioSource.clip = audioClip;
+
+        // Certifica-se de que o áudio será reproduzido em loop
+        audioSource.loop = true;
+
+        // Toca o áudio
+        audioSource.Play();
+    }
+}
 ## Script Vida inimigo
 
 using UnityEngine;
