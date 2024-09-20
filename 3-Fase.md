@@ -258,7 +258,7 @@ public class MultiplicacaoPerseguicao : MonoBehaviour
 
 ## Cenario
 
-![IMG_20240519_214114_542_LL.jpg](https://github.com/Amanda-Meneghin/470-Jogo/assets/128982469/1330bf70-682f-4bcf-9c21-d9a213d49ee3)
+![Screenshot 2024-09-19 213941](https://github.com/user-attachments/assets/c4ca7761-385b-408c-8c80-c22d05044126)
 
  Mosteiro de são bento um missa linda, que esconde bichos sombrios, história macabra e que nem todo enviado por jesus é uma pessoa boa.
 
