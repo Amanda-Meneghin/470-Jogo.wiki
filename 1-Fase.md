@@ -48,5 +48,193 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
 ## Link do vídeo
 - [Cena1](https://youtu.be/Y3lMpQTpYkk?si=j0dQIWVXpQYSFTYY)
 
-## Código 
-![Codigo](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/825e468b-11d8-41f1-8465-305b9653ddfa))
+## Códigos 
+
+### Vida do personagem
+
+    void Start()
+    {
+        // Ao iniciar o jogo, a vida do player é cheia
+        currentHealth = maxHealth;
+    }
+
+    // Método para causar dano ao jogador
+    public void Takeda Magé(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log("Player tomou " + damage + " de dano. Vida restante: " + currentHealth);
+
+        // Se a vida do jogador chegar a 0, ele morre
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    // Método para curar o jogador
+    public void Heal(int healingAmount)
+    {
+        currentHealth += healingAmount;
+
+        // Impede que a vida exceda o máximo
+        if (currentHealth > maxHealth)
+        {
+            currentHealth = maxHealth;
+        }
+
+        Debug.Log("Player foi curado em " + healingAmount + ". Vida atual: " + currentHealth);
+    }
+
+    // Método para matar o jogador
+    void Die()
+    {
+        Debug.Log("O jogador morreu!");
+        // Aqui você pode implementar o que acontece quando o jogador morre, como reiniciar o jogo ou exibir uma tela de Game Over
+    }
+
+### Ataque do Jogador
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            Attack();
+        }
+    }
+
+    void Attack()
+    {
+        Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
+
+        foreach (Collider2D enemy in hitEnemies)
+        {
+            enemy.GetComponent<EnemyHealth>().TakeDamage(attackDamage);
+        }
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        if (attackPoint == null)
+            return;
+
+        Gizmos.DrawWireSphere(attackPoint.position, attackRange);
+    }
+
+### Movimento do Inimigo
+
+    void Update()
+    {
+        Move();
+    }
+
+    void Move()
+    {
+        if (waypoints.Length == 0)
+            return;
+
+        transform.position = Vector2.MoveTowards(transform.position, waypoints[waypointIndex].position, speed * Time.deltaTime);
+
+        if (Vector2.Distance(transform.position, waypoints[waypointIndex].position) < 0.1f)
+        {
+            waypointIndex = (waypointIndex + 1) % waypoints.Length;
+        }
+    }
+
+### Ataque do Inimigo
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerHealth playerHealth = collision.gameObject.GetComponent<PlayerHealth>();
+            if (playerHealth != null)
+            {
+                playerHealth.TakeDamage(damage);
+            }
+        }
+    }
+
+### Vida do Inimigo
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log($"{gameObject.name} has died!");     
+        Destroy(gameObject); // Destrói o objeto após a morte
+    }
+
+### Movimentação do Personagem
+
+    private Rigidbody2D rb;
+    private Vector2 movement;
+    private bool isGrounded;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        rb.constraints = RigidbodyConstraints2D.FreezeRotation; // Congela a rotação
+        if (groundCheck == null)
+        {
+            Debug.LogError("GroundCheck Transform not assigned in the inspector.");
+        }
+    }
+
+    void Update()
+    {
+        // Obtém a entrada do teclado para movimento horizontal
+        movement.x = Input.GetAxisRaw("Horizontal");
+
+        // Verifica se a barra de espaço foi pressionada e se o personagem está no chão
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        {
+            Debug.Log("Space pressed and character is grounded.");
+            Jump();
+        }
+    }
+
+    void FixedUpdate()
+    {
+        // Aplica a movimentação horizontal ao Rigidbody2D
+        rb.velocity = new Vector2(movement.x * speed, rb.velocity.y);
+    }
+
+    private void Jump()
+    {
+        Debug.Log("Jump called with force: " + jumpForce); // Verifica a força aplicada
+        rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+        isGrounded = false; // Define que o personagem não está mais no chão
+    }
+
+    private void LateUpdate()
+    {
+        // Verifica se o personagem está tocando o chão usando um OverlapCircle
+        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        Debug.Log("Is Grounded: " + isGrounded); // Verifica se a detecção do chão está funcionando
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        // Desenha uma esfera na cena para verificar o raio do chão
+        if (groundCheck != null)
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+        }
+    }
+
+
