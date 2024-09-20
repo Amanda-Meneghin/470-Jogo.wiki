@@ -5,6 +5,8 @@ Fase 2: A segunda fase se passará no Parque Nascente do rio Tietê, um ambiente
 ### Zeca, O Falcão
 ![01a67eb7-168b-4ac7-a39b-d4d0b49d2a1b](https://github.com/Amanda-Meneghin/470-Jogo/assets/127865406/f871962b-e9f3-422c-af3c-cd924880e7c3)
 
+![sprite_falcão0](https://github.com/user-attachments/assets/de8d30e7-3e86-4799-8d66-ea625022e653)
+
 Zeca, o Falcão, é o chefe da segunda fase do jogo, localizada no parque ao lado da nascente do Rio Tietê. Ele é um falcão humanoide astuto e imponente, que representa um desafio significativo para o protagonista. Sua personalidade combina características de astúcia, orgulho e ferocidade.
 
 Arrogante e Orgulhoso: Zeca é extremamente orgulhoso de suas habilidades de voo e caça. Ele tem uma atitude arrogante, sempre subestimando seus adversários e vangloriando-se de suas conquistas. Sua confiança muitas vezes beira a presunção.
