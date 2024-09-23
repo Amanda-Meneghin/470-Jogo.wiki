@@ -223,3 +223,52 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
         Destroy(gameObject); // Destrói o objeto após a morte
     }
 
+## Troca de Cena
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement; // Necessário para carregar cenas
+
+public class SceneChangerOnCollision : MonoBehaviour
+{
+    public string sceneName = "Casa";  // Nome da cena que será carregada
+
+    // Este método é chamado quando algo colide com o Collider deste objeto
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        // Verifica se o objeto que colidiu é o player
+        if (other.CompareTag("Player"))
+        {
+            // Troca para a cena especificada
+            SceneManager.LoadScene(sceneName);
+        }
+    }
+}
+
+## Script da música 
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AudioLoop : MonoBehaviour
+{
+    public AudioClip audioClip;  // Referência ao arquivo de áudio
+    private AudioSource audioSource;  // Referência ao componente AudioSource
+
+    void Start()
+    {
+        // Adiciona o componente AudioSource se não existir
+        audioSource = gameObject.AddComponent<AudioSource>();
+
+        // Atribui o áudio ao AudioSource
+        audioSource.clip = audioClip;
+
+        // Certifica-se de que o áudio será reproduzido em loop
+        audioSource.loop = true;
+
+        // Toca o áudio
+        audioSource.Play();
+    }
+}
