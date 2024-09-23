@@ -249,10 +249,10 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
         }
     }
 
-## Troca de Cena
+### Troca de Cena
 
 
-## Script da música
+### Script da música
 
 using System.Collections;
 using System.Collections.Generic;
