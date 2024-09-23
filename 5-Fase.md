@@ -54,6 +54,12 @@ Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cin
 
 ![Cena-5](https://github.com/user-attachments/assets/e9d3ebf4-140f-4983-a746-cc91250bd950)
 
+## Link do Drive(Atualizado)
+- [Fase 5](https://drive.google.com/file/d/1yTfQkv35j1duZT-3FiFRfFuYo09FSgdF/view?usp=drive_link)
+
+## Link do Vídeo(Atualizado)
+
+
 ## Jogabilidade
 
 O Enivaldo irá atacar dando um dash correndo em direção ao protagonista e junto Alinea ficará perto para dar ataques corpo a corpo, enquanto Niviana ficará dando conselhos de ataques para eles, se aproximando e afastando rapidamente.
