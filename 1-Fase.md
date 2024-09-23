@@ -58,7 +58,7 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
 - [Fase 1](https://drive.google.com/file/d/1d9L_s76NRZ5EMrwRgL1Hwwxlu3-eEVV7/view?usp=drive_link)
 
 ## Link do vídeo
-- [Cena1](https://youtu.be/Y3lMpQTpYkk?si=j0dQIWVXpQYSFTYY)
+
 
 ## Códigos 
 
