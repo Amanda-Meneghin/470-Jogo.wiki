@@ -249,6 +249,32 @@ O Enivaldo irá atacar dando um dash correndo em direção ao protagonista e jun
 
 ## Troca de Cena
 
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement; // Necessário para carregar cenas
+
+public class SceneChangerOnDestroy : MonoBehaviour
+{
+    public GameObject alineia;  // Referência ao GameObject "Alineia"
+    public string sceneName = "Patio";  // Nome da cena que será carregada
+
+    void Update()
+    {
+        // Verifica se o objeto "Alineia" foi destruído
+        if (alineia == null)
+        {
+            ChangeScene();  // Chama a função para mudar de cena
+        }
+    }
+
+    // Função que troca para a cena Patio
+    void ChangeScene()
+    {
+        SceneManager.LoadScene(sceneName);
+    }
+}
+
 
 ## Script da música
 
