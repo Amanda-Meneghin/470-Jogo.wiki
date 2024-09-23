@@ -223,7 +223,7 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
         Destroy(gameObject); // Destrói o objeto após a morte
     }
 
-## Troca de Cena
+### Troca de Cena
 
 using System.Collections;
 using System.Collections.Generic;
@@ -246,7 +246,7 @@ public class SceneChangerOnCollision : MonoBehaviour
     }
 }
 
-## Script da música 
+### Script da música 
 
 using System.Collections;
 using System.Collections.Generic;
