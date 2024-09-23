@@ -249,4 +249,32 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
         }
     }
 
+## Troca de Cena
 
+
+## Script da música
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AudioLoop : MonoBehaviour
+{
+    public AudioClip audioClip;  // Referência ao arquivo de áudio
+    private AudioSource audioSource;  // Referência ao componente AudioSource
+
+    void Start()
+    {
+        // Adiciona o componente AudioSource se não existir
+        audioSource = gameObject.AddComponent<AudioSource>();
+
+        // Atribui o áudio ao AudioSource
+        audioSource.clip = audioClip;
+
+        // Certifica-se de que o áudio será reproduzido em loop
+        audioSource.loop = true;
+
+        // Toca o áudio
+        audioSource.Play();
+    }
+}
