@@ -61,7 +61,7 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 - [Fase 2](https://drive.google.com/file/d/1PhJy04G9tSpwcmZHUgthTZQW6hzOO-Ce/view?usp=drive_link)
 
 ## Link do Vídeo(Atualizado)
-
+- https://youtu.be/o1dkvqlMiSw
 
 ## Códigos
 
