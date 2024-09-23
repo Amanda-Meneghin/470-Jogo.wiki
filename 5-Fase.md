@@ -247,7 +247,7 @@ O Enivaldo irá atacar dando um dash correndo em direção ao protagonista e jun
         }
     }
 
-## Troca de Cena
+### Troca de Cena
 
 using System.Collections;
 using System.Collections.Generic;
@@ -276,7 +276,7 @@ public class SceneChangerOnDestroy : MonoBehaviour
 }
 
 
-## Script da música
+### Script da música
 
 using System.Collections;
 using System.Collections.Generic;
