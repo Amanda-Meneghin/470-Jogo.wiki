@@ -62,7 +62,7 @@ A capivara será nossa aliada ajudando a enfrentar os inimigos, o primeiro inimi
 
 ## Códigos 
 
-### Vida do personagem
+### Vida do Jogador
 
 using System.Collections;
 using System.Collections.Generic;
@@ -166,6 +166,103 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+public class InimigoMovimento : MonoBehaviour
+{
+    public float velocidade = 2f;
+    public Transform detectorDeChao;
+    public float distanciaDoChao = 2f;
+    public LayerMask camadaDoChao;
+
+    private bool movendoParaDireita = true;
+
+    void Update()
+    {
+        // Movimento do inimigo na direção horizontal
+        transform.Translate(Vector2.left * velocidade * Time.deltaTime);
+
+        // Criação do Raycast para detectar o chão
+        RaycastHit2D informacaoChao = Physics2D.Raycast(detectorDeChao.position, Vector2.down, distanciaDoChao, camadaDoChao);
+
+        // Verificação se o Raycast não encontrou o chão
+        if (!informacaoChao.collider)
+        {
+            if (movendoParaDireita)
+            {
+                // Inverte a direção para a esquerda
+                transform.eulerAngles = new Vector3(0, -180, 0);
+                movendoParaDireita = false;
+            }
+            else
+            {
+                // Inverte a direção para a direita
+                transform.eulerAngles = new Vector3(0, 0, 0);
+                movendoParaDireita = true;
+            }
+        }
+    }
+}
+
+### Vida do Inimigo
+
+    using UnityEngine;
+
+public class EnemyHealth1 : MonoBehaviour
+{
+    public int maxHealth = 50;
+    private int currentHealth;
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log($"{gameObject.name} has died!");
+
+
+        Destroy(gameObject); // Destrói o objeto após a morte
+    }
+}
+
+### Ataque do Inimigo
+
+using UnityEngine;
+
+public class EnemyAttack1 : MonoBehaviour
+{
+    public int damage = 20;
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerHealth1 playerHealth = collision.gameObject.GetComponent<PlayerHealth1>();
+            if (playerHealth != null)
+            {
+                playerHealth.TakeDamage(damage);
+            }
+        }
+    }
+}
+
+### Movimentação do Jogador
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
 public class PlayerMove1 : MonoBehaviour
 {
     public float speed = 5f; // Velocidade do personagem
@@ -232,91 +329,28 @@ public class PlayerMove1 : MonoBehaviour
     }
 }
 
-### Vida do Inimigo
-
-    void Start()
-    {
-        currentHealth = maxHealth;
-    }
-
-    public void TakeDamage(int damage)
-    {
-        currentHealth -= damage;
-        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
-
-        if (currentHealth <= 0)
-        {
-            Die();
-        }
-    }
-
-    void Die()
-    {
-        Debug.Log($"{gameObject.name} has died!");     
-        Destroy(gameObject); // Destrói o objeto após a morte
-    }
-
-### Movimentação do Personagem
-
-    private Rigidbody2D rb;
-    private Vector2 movement;
-    private bool isGrounded;
-
-    void Start()
-    {
-        rb = GetComponent<Rigidbody2D>();
-        rb.constraints = RigidbodyConstraints2D.FreezeRotation; // Congela a rotação
-        if (groundCheck == null)
-        {
-            Debug.LogError("GroundCheck Transform not assigned in the inspector.");
-        }
-    }
-
-    void Update()
-    {
-        // Obtém a entrada do teclado para movimento horizontal
-        movement.x = Input.GetAxisRaw("Horizontal");
-
-        // Verifica se a barra de espaço foi pressionada e se o personagem está no chão
-        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
-        {
-            Debug.Log("Space pressed and character is grounded.");
-            Jump();
-        }
-    }
-
-    void FixedUpdate()
-    {
-        // Aplica a movimentação horizontal ao Rigidbody2D
-        rb.velocity = new Vector2(movement.x * speed, rb.velocity.y);
-    }
-
-    private void Jump()
-    {
-        Debug.Log("Jump called with force: " + jumpForce); // Verifica a força aplicada
-        rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-        isGrounded = false; // Define que o personagem não está mais no chão
-    }
-
-    private void LateUpdate()
-    {
-        // Verifica se o personagem está tocando o chão usando um OverlapCircle
-        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
-        Debug.Log("Is Grounded: " + isGrounded); // Verifica se a detecção do chão está funcionando
-    }
-
-    void OnDrawGizmosSelected()
-    {
-        // Desenha uma esfera na cena para verificar o raio do chão
-        if (groundCheck != null)
-        {
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
-        }
-    }
-
 ### Troca de Cena
 
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement; // Necessário para carregar cenas
+
+public class SceneChangerOnCollision2 : MonoBehaviour
+{
+    public string sceneName = "Floresta";  // Nome da cena que será carregada
+
+    // Este método é chamado quando algo colide com o Collider deste objeto
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        // Verifica se o objeto que colidiu é o player
+        if (other.CompareTag("Player"))
+        {
+            // Troca para a cena especificada
+            SceneManager.LoadScene(sceneName);
+        }
+    }
+}
 
 ### Script da música
 
@@ -324,9 +358,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class AudioLoop : MonoBehaviour
+public class AudioLoop1 : MonoBehaviour
 {
-    public AudioClip audioClip;  // Referência ao arquivo de áudio
+    public AudioClip audioClip;  // Referência ao arquivo de Audio
     private AudioSource audioSource;  // Referência ao componente AudioSource
 
     void Start()
@@ -334,13 +368,13 @@ public class AudioLoop : MonoBehaviour
         // Adiciona o componente AudioSource se não existir
         audioSource = gameObject.AddComponent<AudioSource>();
 
-        // Atribui o áudio ao AudioSource
+        // Atribui o Audio ao AudioSource
         audioSource.clip = audioClip;
 
-        // Certifica-se de que o áudio será reproduzido em loop
+        // Certifica-se de que o Audio será reproduzido em loop
         audioSource.loop = true;
 
-        // Toca o áudio
+        // Toca o Audio
         audioSource.Play();
     }
 }
