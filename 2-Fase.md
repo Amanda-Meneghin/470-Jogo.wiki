@@ -57,9 +57,6 @@ Para a fase 2, a escolha do verde escuro para as arvores representa vida e marro
 
 O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas, em seguida o João-de-Barro irá atacar usando uma mochila cheia de barro que está ligada a uma arma que será usado para o ataque, e o falcão irá ficar voando e no seu ataque avança para baixo focando no protagonista dando bicadas também. 
 
-## Link do Drive(Atualizado)
-- [Fase 2](https://drive.google.com/file/d/1PhJy04G9tSpwcmZHUgthTZQW6hzOO-Ce/view?usp=drive_link)
-
 ## Link do Vídeo(Atualizado)
 - https://youtu.be/o1dkvqlMiSw
 
