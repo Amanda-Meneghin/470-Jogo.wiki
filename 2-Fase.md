@@ -43,7 +43,7 @@ Para a fase 2, a escolha do verde escuro para as arvores representa vida e marro
 
 ![Fase 2](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/ac87f934-df4a-49ca-b4ad-c3a4cc89e818)
 
-![Cena-2](https://github.com/user-attachments/assets/8012c68f-a231-45f1-8574-455061852764)
+![Cena floresta](https://github.com/user-attachments/assets/962af30d-64f0-400b-8af6-4c3b5af8da8b)
 
 ![Cena-2 1](https://github.com/user-attachments/assets/f1fdc109-1510-4f50-a22b-37f29776a404)
 
