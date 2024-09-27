@@ -45,7 +45,7 @@ Para a fase 2, a escolha do verde escuro para as arvores representa vida e marro
 
 ![Cena floresta](https://github.com/user-attachments/assets/962af30d-64f0-400b-8af6-4c3b5af8da8b)
 
-![Cena-2 1](https://github.com/user-attachments/assets/f1fdc109-1510-4f50-a22b-37f29776a404)
+![Cena casa](https://github.com/user-attachments/assets/9d551d14-de7a-439d-9957-7e93247784da)
 
 ## Assets usados
 
