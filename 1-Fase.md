@@ -44,7 +44,7 @@ Para a fase 1, a escolha do azul para a nascente representa serenidade e bege pa
 
 ![Fase 1](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/85d39fdd-91ad-426b-b39d-86d1a125dc43)
 
-![Cena-1](https://github.com/user-attachments/assets/f0f0b21d-6efa-40af-82fa-11e100bd92b0)
+![Cena 1 competa](https://github.com/user-attachments/assets/9db25973-cfb6-4f80-b9bb-c0c67d640e7c)
 
 ## Assets usados
 
