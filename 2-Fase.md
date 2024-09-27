@@ -605,5 +605,3 @@ public class EnemyAttack2 : MonoBehaviour
         }
     }
 }
-
-### Troca de Cena
