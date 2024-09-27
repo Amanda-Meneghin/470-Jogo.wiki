@@ -50,7 +50,7 @@ Para a fase 5, como se passa em uma prisão, a cor principal escolhida foi o cin
 
 ![Fase 5](https://github.com/Amanda-Meneghin/470-Jogo/assets/127872372/d43764f0-86ee-4b59-9468-7042a51c34e0)
 
-![Cena-5 1](https://github.com/user-attachments/assets/2a4a187c-eb74-471e-b5c3-85e710998e2e)
+![Cena Corredor](https://github.com/user-attachments/assets/2cb60011-a5f3-49a6-a985-f61592d1691e)
 
 ![Cena-5](https://github.com/user-attachments/assets/e9d3ebf4-140f-4983-a746-cc91250bd950)
 
