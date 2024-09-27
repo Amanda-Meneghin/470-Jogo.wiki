@@ -65,37 +65,91 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 
 ## Códigos
 
-### Movimentação do Personagem
+## Cena da Floresta
+
+### Movimentação do Jogador
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+public class PlayerMove1 : MonoBehaviour
+{
+    public float speed = 5f; // Velocidade do personagem
+    public float jumpForce = 2f; // Força do pulo ajustada
+    public LayerMask groundLayer; // Layer para verificar se o personagem está no chão
+    public Transform groundCheck; // Transform para verificar se o personagem está no chão
+    public float groundCheckRadius = 0.2f; // Raio para a checagem de chão
+
+    private Rigidbody2D rb;
+    private Vector2 movement;
+    private bool isGrounded;
 
     void Start()
     {
-        rb = GetComponent<Rigidbody2D>();  // Obtém o componente Rigidbody2D
+        rb = GetComponent<Rigidbody2D>();
+        rb.constraints = RigidbodyConstraints2D.FreezeRotation; // Congela a rotação
+        if (groundCheck == null)
+        {
+            Debug.LogError("GroundCheck Transform not assigned in the inspector.");
+        }
     }
 
     void Update()
     {
-        // Movimento horizontal
-        float moveInput = Input.GetAxis("Horizontal");
-        rb.velocity = new Vector2(moveInput * moveSpeed, rb.velocity.y);
+        // Obtém a entrada do teclado para movimento horizontal
+        movement.x = Input.GetAxisRaw("Horizontal");
 
-        // Pulo
+        // Verifica se a barra de espaço foi pressionada e se o personagem está no chão
         if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
         {
-            rb.AddForce(new Vector2(0f, jumpForce), ForceMode2D.Impulse);
-            isGrounded = false;
+            Debug.Log("Space pressed and character is grounded.");
+            Jump();
         }
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    void FixedUpdate()
     {
-        // Verifica se o personagem está colidindo com o chão para permitir o pulo novamente
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            isGrounded = true;
-        }
+        // Aplica a movimentação horizontal ao Rigidbody2D
+        rb.velocity = new Vector2(movement.x * speed, rb.velocity.y);
     }
 
-### Vida do Personagem
+    private void Jump()
+    {
+        Debug.Log("Jump called with force: " + jumpForce); // Verifica a força aplicada
+        rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+        isGrounded = false; // Define que o personagem não está mais no chão
+    }
+
+    private void LateUpdate()
+    {
+        // Verifica se o personagem está tocando o chão usando um OverlapCircle
+        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+        Debug.Log("Is Grounded: " + isGrounded); // Verifica se a detecção do chão está funcionando
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        // Desenha uma esfera na cena para verificar o raio do chão
+        if (groundCheck != null)
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+        }
+    }
+}
+
+### Vida do Jogador
+
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+    using UnityEngine.SceneManagement; // Importa a biblioteca necessária para carregar e reiniciar cenas
+
+public class PlayerHealth1 : MonoBehaviour
+{
+    public int maxHealth = 100; // Vida máxima do jogador
+    private int currentHealth; // Vida atual do jogador
 
     void Start()
     {
@@ -134,10 +188,27 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
     void Die()
     {
         Debug.Log("O jogador morreu!");
-        // Aqui você pode implementar o que acontece quando o jogador morre, como reiniciar o jogo ou exibir uma tela de Game Over
+        RestartLevel(); // Chama o método que reinicia a fase
     }
 
-### Ataque do Personagem 
+    // Método para reiniciar a fase
+    void RestartLevel()
+    {
+        // Obtém o nome da cena atual e recarrega a mesma cena
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+}
+
+### Ataque do Jogador
+
+    using UnityEngine;
+
+public class PlayerAttack1 : MonoBehaviour
+{
+    public int attackDamage = 10;
+    public Transform attackPoint;
+    public float attackRange = 0.5f;
+    public LayerMask enemyLayers;
 
     void Update()
     {
@@ -153,7 +224,7 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 
         foreach (Collider2D enemy in hitEnemies)
         {
-            enemy.GetComponent<EnemyHealth>().TakeDamage(attackDamage);
+            enemy.GetComponent<EnemyHealth1>().TakeDamage(attackDamage);
         }
     }
 
@@ -164,42 +235,58 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 
         Gizmos.DrawWireSphere(attackPoint.position, attackRange);
     }
+}
 
 ### Movimento do Inimigo
 
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+public class InimigoMovimento : MonoBehaviour
+{
+    public float velocidade = 2f;
+    public Transform detectorDeChao;
+    public float distanciaDoChao = 2f;
+    public LayerMask camadaDoChao;
+
+    private bool movendoParaDireita = true;
+
     void Update()
     {
-        Move();
-    }
+        // Movimento do inimigo na direção horizontal
+        transform.Translate(Vector2.left * velocidade * Time.deltaTime);
 
-    void Move()
-    {
-        if (waypoints.Length == 0)
-            return;
+        // Criação do Raycast para detectar o chão
+        RaycastHit2D informacaoChao = Physics2D.Raycast(detectorDeChao.position, Vector2.down, distanciaDoChao, camadaDoChao);
 
-        transform.position = Vector2.MoveTowards(transform.position, waypoints[waypointIndex].position, speed * Time.deltaTime);
-
-        if (Vector2.Distance(transform.position, waypoints[waypointIndex].position) < 0.1f)
+        // Verificação se o Raycast não encontrou o chão
+        if (!informacaoChao.collider)
         {
-            waypointIndex = (waypointIndex + 1) % waypoints.Length;
-        }
-    }
-
-### Ataque do Inimigo
-
-    void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Player"))
-        {
-            PlayerHealth playerHealth = collision.gameObject.GetComponent<PlayerHealth>();
-            if (playerHealth != null)
+            if (movendoParaDireita)
             {
-                playerHealth.TakeDamage(damage);
+                // Inverte a direção para a esquerda
+                transform.eulerAngles = new Vector3(0, -180, 0);
+                movendoParaDireita = false;
+            }
+            else
+            {
+                // Inverte a direção para a direita
+                transform.eulerAngles = new Vector3(0, 0, 0);
+                movendoParaDireita = true;
             }
         }
     }
+}
 
 ### Vida do Inimigo
+
+    using UnityEngine;
+
+public class EnemyHealth1 : MonoBehaviour
+{
+    public int maxHealth = 50;
+    private int currentHealth;
 
     void Start()
     {
@@ -219,9 +306,33 @@ O exercito de cabeça-seca iram atacar estrategicamente avançando dando bicadas
 
     void Die()
     {
-        Debug.Log($"{gameObject.name} has died!");       
+        Debug.Log($"{gameObject.name} has died!");
+
+
         Destroy(gameObject); // Destrói o objeto após a morte
     }
+}
+
+### Ataque do Inimigo
+
+using UnityEngine;
+
+public class EnemyAttack1 : MonoBehaviour
+{
+    public int damage = 20;
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerHealth1 playerHealth = collision.gameObject.GetComponent<PlayerHealth1>();
+            if (playerHealth != null)
+            {
+                playerHealth.TakeDamage(damage);
+            }
+        }
+    }
+}
 
 ### Troca de Cena
 
@@ -230,9 +341,9 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement; // Necessário para carregar cenas
 
-public class SceneChangerOnCollision : MonoBehaviour
+public class SceneChangerOnCollision2 : MonoBehaviour
 {
-    public string sceneName = "Casa";  // Nome da cena que será carregada
+    public string sceneName = "Floresta";  // Nome da cena que será carregada
 
     // Este método é chamado quando algo colide com o Collider deste objeto
     void OnTriggerEnter2D(Collider2D other)
@@ -252,7 +363,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class AudioLoop : MonoBehaviour
+public class AudioLoop2 : MonoBehaviour
 {
     public AudioClip audioClip;  // Referência ao arquivo de áudio
     private AudioSource audioSource;  // Referência ao componente AudioSource
@@ -272,3 +383,227 @@ public class AudioLoop : MonoBehaviour
         audioSource.Play();
     }
 }
+
+### Vida da Capivara
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class CapivaraHealth : MonoBehaviour
+{
+    // Método chamado quando há uma colisão
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        // Verifica se o objeto colidido tem a tag "Inimigo" e a layer "Inimigo"
+        if (collision.gameObject.CompareTag("Inimigo") && collision.gameObject.layer == LayerMask.NameToLayer("Inimigo"))
+        {
+            Debug.Log("A capivara morreu!");
+            Destroy(gameObject); // Destrói a capivara (ou seja, o sprite dela)
+        }
+    }
+}
+
+## Cena da Casa
+
+### Movimentação do Jogador
+
+using UnityEngine;
+
+public class PlayerMovement2 : MonoBehaviour
+{
+    public float moveSpeed = 5f;  // Velocidade de movimento horizontal
+    public float jumpForce = 5f;  // Força do pulo
+    private bool isGrounded = true;  // Verifica se o personagem está no chão
+
+    private Rigidbody2D rb;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();  // Obtém o componente Rigidbody2D
+    }
+
+    void Update()
+    {
+        // Movimento horizontal
+        float moveInput = Input.GetAxis("Horizontal");
+        rb.velocity = new Vector2(moveInput * moveSpeed, rb.velocity.y);
+
+        // Pulo
+        if (Input.GetKeyDown(KeyCode.Space) && isGrounded)
+        {
+            rb.AddForce(new Vector2(0f, jumpForce), ForceMode2D.Impulse);
+            isGrounded = false;
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        // Verifica se o personagem está colidindo com o chão para permitir o pulo novamente
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = true;
+        }
+    }
+}
+
+### Vida do Jogador
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.SceneManagement; // Importa a biblioteca necessária para carregar e reiniciar cenas
+
+public class PlayerHealth2 : MonoBehaviour
+{
+    public int maxHealth = 100; // Vida máxima do jogador
+    private int currentHealth; // Vida atual do jogador
+
+    void Start()
+    {
+        // Ao iniciar o jogo, a vida do player é cheia
+        currentHealth = maxHealth;
+    }
+
+    // Método para causar dano ao jogador
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log("Player tomou " + damage + " de dano. Vida restante: " + currentHealth);
+
+        // Se a vida do jogador chegar a 0, ele morre
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    // Método para curar o jogador
+    public void Heal(int healingAmount)
+    {
+        currentHealth += healingAmount;
+
+        // Impede que a vida exceda o máximo
+        if (currentHealth > maxHealth)
+        {
+            currentHealth = maxHealth;
+        }
+
+        Debug.Log("Player foi curado em " + healingAmount + ". Vida atual: " + currentHealth);
+    }
+
+    // Método para matar o jogador
+    void Die()
+    {
+        Debug.Log("O jogador morreu!");
+        RestartLevel(); // Chama o método que reinicia a fase
+    }
+
+    // Método para reiniciar a fase
+    void RestartLevel()
+    {
+        // Obtém o nome da cena atual e recarrega a mesma cena
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+}
+
+### Ataque do Jogador
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class PlayerAttack2 : MonoBehaviour
+{
+    public int attackDamage = 10;
+    public Transform attackPoint;
+    public float attackRange = 0.5f;
+    public LayerMask enemyLayers;
+
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            Attack();
+        }
+    }
+
+    void Attack()
+    {
+        Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
+
+        foreach (Collider2D enemy in hitEnemies)
+        {
+            enemy.GetComponent<EnemyHealth2>().TakeDamage(attackDamage);
+        }
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        if (attackPoint == null)
+            return;
+
+        Gizmos.DrawWireSphere(attackPoint.position, attackRange);
+    }
+}
+
+### Vida do Inimigo
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class EnemyHealth2 : MonoBehaviour
+{
+    public int maxHealth = 50;
+    private int currentHealth;
+
+    void Start()
+    {
+        currentHealth = maxHealth;
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHealth -= damage;
+        Debug.Log($"{gameObject.name} took {damage} damage! Current health: {currentHealth}");
+
+        if (currentHealth <= 0)
+        {
+            Die();
+        }
+    }
+
+    void Die()
+    {
+        Debug.Log($"{gameObject.name} has died!");
+
+
+        Destroy(gameObject); // Destrói o objeto após a morte
+    }
+}
+
+### Ataque do Inimigo
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class EnemyAttack2 : MonoBehaviour
+{
+    public int damage = 20;
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerHealth2 playerHealth = collision.gameObject.GetComponent<PlayerHealth2>();
+            if (playerHealth != null)
+            {
+                playerHealth.TakeDamage(damage);
+            }
+        }
+    }
+}
+
+### Troca de Cena
